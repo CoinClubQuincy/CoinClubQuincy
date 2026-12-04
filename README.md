@@ -1,6 +1,6 @@
 # Quincy Jones
 
-**R. Quincy Jones** · Developer advocate and AWS builder · Phoenix, Arizona
+**R. Quincy Jones** · Developer and AWS builder · Phoenix, Arizona
 
 I build developer-facing products on AWS and help developers adopt them.
 
