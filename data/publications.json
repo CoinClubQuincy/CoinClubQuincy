@@ -1,0 +1,23 @@
+[
+  {
+    "id": "publication-candidate-crypto-feels-like-whatever",
+    "title": "Crypto Feels Like Whatever People Are Doing",
+    "year": 2026,
+    "status": "source_link_required",
+    "distribution": []
+  },
+  {
+    "id": "publication-candidate-blockchain-ai-big-data",
+    "title": "Blockchain, AI and Big Data Analysis",
+    "year": 2023,
+    "status": "source_link_required",
+    "distribution": []
+  },
+  {
+    "id": "publication-candidate-delegated-authorities",
+    "title": "Delegated Authorities and Identity Notarization",
+    "year": 2022,
+    "status": "source_link_required",
+    "distribution": []
+  }
+]
