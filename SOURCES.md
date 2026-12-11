@@ -15,8 +15,11 @@
 3. Do not treat scheduled jobs, repository size, or an announcement as proof of production outcomes or participation.
 4. Preserve corrections when prior public claims were unsupported.
 5. Prefer direct links to original evidence.
-6. Record unresolved candidates privately until the source is recoverable.
+6. Record unresolved or inaccessible sources in the private research backlog.
+7. Distinguish a submitted contribution from an accepted contribution, a fork from production adoption, and an event listing from completed participation.
 
-## Current repository inventory
+## Identity reconciliation
 
-As of the December 11, 2026 connector snapshot, the account returned 83 accessible repositories: 34 public and 49 private. This count should be refreshed before publication of a dated release.
+Search and reconcile Roland Quincy Jones, R. Quincy Jones, Roland Q. Jones, YourBroQuincy, CoinClubQuincy, CoinClubCrypto, QuincyChillBro, and QCloud-DevOps.
+
+Private repository counts and account-inventory metadata are operational research facts, not necessary public biography content.
