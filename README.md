@@ -22,8 +22,13 @@ Building intelligence infrastructure, developer-facing systems, and software tha
 - [Developer Relations & public engagement](DEVELOPER_RELATIONS.md)
 - [Public recognition & third-party mentions](RECOGNITION.md)
 - [Sources and verification rules](SOURCES.md)
+- [Professional Chronicle standard](CHRONICLE_STANDARD.md)
+- [Discovery backlog](DISCOVERY_BACKLOG.md)
+- [Publications ledger](PUBLICATIONS.md)
+- [Maintenance policy](MAINTENANCE.md)
 - [Machine-readable appearances](data/appearances.json)
 - [Machine-readable recognition](data/recognition.json)
+- [Machine-readable publications](data/publications.json)
 
 ## Selected public work
 
