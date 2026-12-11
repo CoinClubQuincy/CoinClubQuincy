@@ -22,6 +22,19 @@ Phoenix, Arizona · [LinkedIn](https://www.linkedin.com/in/quincy-jones-456b9716
 - Presented at the [APEX XRPL Developer Summit](https://www.youtube.com/watch?v=Y9QzqlZbxeA) and co-presented the XDC 2.0 update at Consensus 2023.
 - Selected as an expert judge for the [Hedera OpenConvAI Hackathon Demo Day](https://hol.org/hederaai).
 
+## Selected Public Works
+
+| Project | Description |
+|---|---|
+| [ARC — Augmented Runtime Command & Control](https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server) | Governed infrastructure orchestration and agentic execution, emphasizing authorization, operational intelligence, automation, and independent verification. |
+| [NetRunner](https://github.com/CoinClubQuincy/Netrunner) | Local-first, voice-native augmented computing environment connecting contextual intelligence with remote agents, infrastructure, and execution systems. |
+| [CoinClub Framework](https://github.com/CoinClubQuincy/CoinClub_Framework) | Multi-chain Python framework for blockchain integration and application development. |
+| [AWS CloudFormation Infrastructure Library](https://github.com/CoinClubQuincy/AWS-CloudFormation-Infrastructure-Library) | Reusable infrastructure-as-code templates for deploying and managing AWS environments. |
+| [XRC-SHARES](https://github.com/CoinClubQuincy/XRC-SHARES) | Proposed token standard for programmable ownership, dividend distribution, and financial instruments. |
+| [Interface Model Language (IML)](https://github.com/CoinClubQuincy/Contract_Interface_Model_Language) | A declarative approach to modeling and dynamically generating interfaces from structured definitions, extending beyond its original smart-contract foundations. |
+
+IML’s description reflects the architectural direction of the project; it is not presented as a verified claim about every current implementation detail.
+
 ## Flagship projects
 
 ### [Bureauify](https://bureauify.com) — Government information and institutional intelligence
@@ -91,7 +104,6 @@ My current work brings together public-information retrieval, institutional inte
 - [XDC Python SDK V1](https://github.com/CoinClubQuincy/XDC_Python_SDK_V1) — Python SDK work for XDC development.
 - [Web3 REST API](https://github.com/CoinClubQuincy/Web3RestAPI) — REST-oriented blockchain integration work.
 - [Private XDC Node Setup Script](https://github.com/CoinClubQuincy/PrivateXDCNode_SetupScript) — private-network setup automation.
-- [XDC Lemonade Stand](https://github.com/CoinClubQuincy/XDC-LemonadeStand) — workshop decentralized application.
 
 ### Programmable financial systems and token standards
 
