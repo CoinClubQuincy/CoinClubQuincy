@@ -1,0 +1,15 @@
+[
+  {
+    "id": "recognition-xdc-communication",
+    "organization": "XDC Network",
+    "type": "institutional_acknowledgment",
+    "status": "source_recheck_required",
+    "notes": "Preserve the original quotation and canonical URL before publication."
+  },
+  {
+    "id": "recognition-community-support",
+    "type": "community_acknowledgment",
+    "status": "source_recheck_required",
+    "notes": "Do not publish until the individual post permalink is verified."
+  }
+]
