@@ -1,15 +1,39 @@
 [
   {
-    "id": "recognition-xdc-communication",
-    "organization": "XDC Network",
-    "type": "institutional_acknowledgment",
-    "status": "source_recheck_required",
-    "notes": "Preserve the original quotation and canonical URL before publication."
+    "id": "recognition-fintech-general-audience",
+    "date": "2022-02-05",
+    "organization": "FinTech Magazine",
+    "type": "editorial_biography",
+    "quote": "well-suited to break down the fundamentals of blockchain-based technologies for general audiences.",
+    "source": "https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-of-nfts-in-finance-and-trade",
+    "status": "verified_primary"
   },
   {
-    "id": "recognition-community-support",
-    "type": "community_acknowledgment",
-    "status": "source_recheck_required",
-    "notes": "Do not publish until the individual post permalink is verified."
+    "id": "recognition-hedera-judge",
+    "date": "2025-05-20/2025-05-21",
+    "organization": "Hedera x AI / Hashgraph Online",
+    "type": "institutional_selection",
+    "role": "expert judge",
+    "sources": [
+      "https://hol.org/hederaai",
+      "https://genfinity.io/2025/05/29/hedera-may-2025-developments/"
+    ],
+    "status": "verified_primary_and_corrobated"
+  },
+  {
+    "id": "recognition-ray-fuentes-speaker",
+    "date": "2024-09-03",
+    "organization": "Ray Fuentes",
+    "type": "independent_media_introduction",
+    "quote": "a prominent public speaker",
+    "status": "candidate_canonical_url_required"
+  },
+  {
+    "id": "recognition-reddit-community",
+    "date": "2021-06-29",
+    "organization": "Reddit community",
+    "type": "community_reception",
+    "quote": "probably one of the most informed guys i’ve seen.",
+    "status": "candidate_permalink_required"
   }
 ]
