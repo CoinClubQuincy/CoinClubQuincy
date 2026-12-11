@@ -1,0 +1,26 @@
+[
+  {
+    "id": "appearance-apex-xrpl-2021",
+    "date": "2021",
+    "title": "APEX XRPL Developer Summit",
+    "role": "speaker",
+    "status": "publicly_documented",
+    "source": "https://www.youtube.com/watch?v=Y9QzqlZbxeA"
+  },
+  {
+    "id": "appearance-consensus-2023",
+    "date": "2023",
+    "title": "Consensus: XDC 2.0 update",
+    "role": "co-presenter",
+    "status": "candidate_primary_source",
+    "notes": "Attach the canonical event or recording source before labeling fully verified."
+  },
+  {
+    "id": "appearance-xdc-community-voices",
+    "date": "2021",
+    "title": "XDC Foundation Community Voices interview",
+    "role": "interviewer",
+    "status": "publicly_documented",
+    "notes": "Use the verified foundation-hosted recording URL in the next evidence refresh."
+  }
+]
