@@ -1,0 +1,26 @@
+[
+  {
+    "id": "publication-defi-nfts",
+    "title": "The Key to Bringing DeFi to the Masses May Lie in NFTs",
+    "date": "2022-03-17",
+    "author": "R. Quincy Jones",
+    "sources": ["https://xdc.org/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts"],
+    "status": "verified_primary"
+  },
+  {
+    "id": "publication-nfts-finance-trade",
+    "title": "Opinion: Real-World Use Cases for NFTs in Finance and Trade",
+    "date": "2022-02-05",
+    "author": "R. Quincy Jones",
+    "sources": ["https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-of-nfts-in-finance-and-trade"],
+    "status": "verified_primary"
+  },
+  {
+    "id": "publication-commodification-data",
+    "title": "The Commodification of Data with the XDC Network",
+    "date": "2022-04-28",
+    "author": "Quincy Jones",
+    "sources": ["https://medium.com/@quincyj/the-commodification-of-data-with-the-xdc-network-builditonxdc-b02eedd50b0b"],
+    "status": "verified_primary"
+  }
+]

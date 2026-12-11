@@ -1,0 +1,66 @@
+[
+  {
+    "id": "appearance-hedera-openconvai-2025",
+    "date": "2025-05-20/2025-05-21",
+    "title": "Hedera OpenConvAI Hackathon Demo Day",
+    "role": "judge",
+    "affiliation": "XDC Foundation",
+    "status": "verified_primary",
+    "sources": [
+      "https://hol.org/hederaai",
+      "https://genfinity.io/2025/05/29/hedera-may-2025-developments/"
+    ]
+  },
+  {
+    "id": "appearance-apex-xrpl-2021",
+    "date": "2021",
+    "title": "APEX XRPL Developer Summit",
+    "role": "speaker",
+    "status": "publicly_documented",
+    "sources": ["https://www.youtube.com/watch?v=Y9QzqlZbxeA"]
+  },
+  {
+    "id": "appearance-consensus-2023",
+    "date": "2023",
+    "title": "Consensus: XDC 2.0 update",
+    "role": "co-presenter",
+    "status": "publicly_documented",
+    "sources": ["https://finance.yahoo.com/news/xdc-network-makes-splash-consensus-140000099.html"]
+  },
+  {
+    "id": "appearance-xdc-community-voices-2021",
+    "date": "2021-11",
+    "title": "XDC Foundation Community Voices interview",
+    "role": "interviewer",
+    "status": "verified_primary",
+    "sources": ["https://www.youtube.com/watch?v=jVkm4N2c2N4"]
+  },
+  {
+    "id": "appearance-onxdc-live-2023",
+    "date": "2023-08",
+    "title": "onXDC Live",
+    "role": "speaker",
+    "status": "candidate_requires_agenda_reconciliation",
+    "notes": "The discovery record indicates three separately scheduled engagements."
+  },
+  {
+    "id": "appearance-ray-fuentes-2024",
+    "date": "2024-09-03",
+    "title": "XDC & Blockchain’s Future: Live Q&A",
+    "role": "interviewee",
+    "status": "candidate_canonical_url_required"
+  },
+  {
+    "id": "appearance-ray-fuentes-2026",
+    "date": "2026-06-05",
+    "title": "AI, Tokenization, Regulation and Liquidity",
+    "role": "interviewee",
+    "status": "candidate_canonical_url_required"
+  },
+  {
+    "id": "appearance-trevor-talley-just-shilling",
+    "title": "Just Shilling",
+    "role": "guest",
+    "status": "unresolved_original_episode"
+  }
+]
