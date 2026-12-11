@@ -2,6 +2,12 @@
 
 Cross-published items should be represented as one intellectual work with multiple distribution sources.
 
+## Verified or publicly documented works
+
+- [The Key to Bringing DeFi to the Masses May Lie in NFTs](https://xdc.org/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts) — March 17, 2022; by R. Quincy Jones.
+- [Opinion: Real-World Use Cases for NFTs in Finance and Trade](https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-of-nfts-in-finance-and-trade) — February 5, 2022; by R. Quincy Jones for FinTech Magazine.
+- [The Commodification of Data with the XDC Network](https://medium.com/@quincyj/the-commodification-of-data-with-the-xdc-network-builditonxdc-b02eedd50b0b) — April 28, 2022; Medium / BuildItOnXDC.
+
 ## Recovered publication candidates
 
 | Work | Year | Status |
@@ -18,5 +24,3 @@ Cross-published items should be represented as one intellectual work with multip
 | Testnet Node Synchronization | 2022 | Source link and authorship verification required |
 | Dividend-Yielding Token Standard Proposal | 2022 | Source link and authorship verification required |
 | Delegated Authorities and Identity Notarization | 2022 | Source link and authorship verification required |
-
-The publication ledger should later add Nasdaq, Medium, XDC developer forum, FinTech Magazine, TabbFORUM, and organizational reproductions with canonical source links and deduplication notes.
