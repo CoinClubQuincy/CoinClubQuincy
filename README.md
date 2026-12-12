@@ -45,7 +45,7 @@ As founder and principal engineer, I own the product architecture, frontend, bac
 
 The public application is built with React and TypeScript on the frontend and Python services on AWS, including CloudFront, S3, API Gateway, Lambda, DynamoDB, OpenSearch, Cognito, EventBridge, and CloudFormation. The private production repository contains the detailed implementation record; the public archive describes the system without exposing proprietary source code.
 
-[Visit Bureauify](https://bureauify.com) · [Public portfolio notes](PORTFOLIO.md)
+[Visit Bureauify](https://bureauify.com) · 
 
 ### [ARC](https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server) — Governed automation and operations
 
@@ -153,7 +153,7 @@ Conducted an interview with Professor Pramod Viswanath for the XDC Foundation co
 
 ### onXDC Live — 2023
 
-The historical event inventory indicates three separately scheduled engagements in August 2023. They remain listed for source reconciliation as individual appearances rather than being collapsed into one conference entry.
+The [onXDC Live agenda](https://www.onxdc.io/events) records multiple engagements across August 25–26, 2023, including a dApps presentation, an enterprise-solutions panel, and a personal XDC journey talk.
 
 ### Developer education and ecosystem support
 
@@ -171,10 +171,10 @@ An event announcement is not treated as proof of participation; each record is c
 
 Across multiple interviews, I discussed tokenization, financial infrastructure, institutional adoption, regulation, and the future of blockchain systems.
 
-- September 3, 2024 — [XDC & Blockchain’s Future: Live Q&A](https://www.youtube.com/results?search_query=Quincy+Jones+Ray+Fuentes+XDC)
-- June 5, 2026 — AI, tokenization, regulation, and liquidity discussion
+- September 3, 2024 — [XDC & Blockchain’s Future: Live Q&A](https://www.youtube.com/watch?v=ibt4xDTNu3k)
+- 2026 — [AI, Tokenization, Regulation and Liquidity](https://www.youtube.com/watch?v=jQ8gHvvP0-o)
 
-The direct canonical video URLs are still being reconciled; the search link is intentionally not presented as final evidence.
+These conversations covered tokenization, financial infrastructure, institutional adoption, regulation, liquidity, and the role of AI as an abstraction layer for traditional enterprises.
 
 ### Trevor Talley — Just Shilling
 
@@ -268,13 +268,12 @@ My work is guided by several recurring principles:
 - **Technical and institutional context belong together.** Software is more valuable when it accounts for finance, governance, access, incentives, and the people who must use it.
 - **Career history is evidence.** Repositories, writing, recordings, contributions, and independent recognition form a connected record rather than isolated highlights.
 
-## Supporting archive
+## Professional archive policy
 
-The supporting files provide maintenance and structured data behind this page:
+This README is the public portfolio and résumé. It contains the substantive professional record directly on the page.
 
-- [Biography source notes](BIOGRAPHY.md) · [Timeline](TIMELINE.md) · [Engineering portfolio](PORTFOLIO.md)
-- [Developer Relations records](DEVELOPER_RELATIONS.md) · [Recognition records](RECOGNITION.md) · [Publications ledger](PUBLICATIONS.md)
-- [Professional Chronicle standard](CHRONICLE_STANDARD.md) · [Discovery backlog](DISCOVERY_BACKLOG.md) · [Maintenance policy](MAINTENANCE.md)
-- [Appearances JSON](data/appearances.json) · [Recognition JSON](data/recognition.json) · [Publications JSON](data/publications.json)
+The repository’s supporting Markdown and JSON files are maintenance artifacts for evidence reconciliation, structured records, and future versioning. They are not required for a visitor to understand the career, projects, publications, speaking history, or professional philosophy.
 
-The README is the public interface. Supporting files are the maintenance and evidence backend.
+---
+
+*Last materially updated: December 2026.*
