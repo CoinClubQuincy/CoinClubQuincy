@@ -95,7 +95,6 @@ I build systems that make complex institutions and computing environments easier
 - **XDC Foundation** — Python SDK forked from my original repository. [Foundation GitHub](https://github.com/xdcfoundation) · [Original SDK](https://github.com/CoinClubQuincy/XDC_Python_SDK_V1). Fork provenance, not adoption.
 - **XDC Foundation (2023)** — Credited for reusable developer templates and agreement automation. [Developer ecosystem article](https://xdc.org/articles/vantage-point-growing-developer) · [Foundation recap](https://xdc.org/articles/xdc-weekly-jul-16).
 - **Genfinity (2026)** — Cited my institutional-adoption argument in a subsequent HashPack discussion. [Article](https://genfinity.io/2026/09/10/cross-chain-builder-spotlight-xdc-algorand-hedera-builders-interview/).
-- **Ray Fuentes (2026)** — Named among his executive and industry interview subjects. [Professional retrospective](https://rayfuentes.io/from-setback-to-scale-what-i-built-after-linqto-and-why-im-taking-a-step-back/).
 
 ## Public Speaking
 

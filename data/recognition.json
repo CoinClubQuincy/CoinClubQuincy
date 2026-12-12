@@ -19,21 +19,5 @@
       "https://genfinity.io/2025/05/29/hedera-may-2025-developments/"
     ],
     "status": "verified_primary_and_corroborated"
-  },
-  {
-    "id": "recognition-ray-fuentes-speaker",
-    "date": "2024-09-03",
-    "organization": "Ray Fuentes",
-    "type": "independent_media_introduction",
-    "quote": "a prominent public speaker",
-    "status": "candidate_canonical_url_required"
-  },
-  {
-    "id": "recognition-reddit-community",
-    "date": "2021-06-29",
-    "organization": "Reddit community",
-    "type": "community_reception",
-    "quote": "probably one of the most informed guys i’ve seen.",
-    "status": "candidate_permalink_required"
   }
 ]

@@ -13,11 +13,7 @@ Developer relations is a standalone part of this professional record: it include
 
 ## Professional media and interviews
 
-- **Ray Fuentes, September 3, 2024** — “XDC & Blockchain’s Future: Live Q&A”; independent interview record. Direct canonical video URL still needs to be attached.
-- **Ray Fuentes, June 5, 2026** — discussion of AI, tokenization, regulation, and liquidity; direct canonical video URL still needs to be attached.
-- **Trevor Talley / Just Shilling** — public appearance lead; original episode URL remains unresolved.
-- **Jake Claver, January 2024** — host-archive coverage of finance, technology, and wealth management discussion; canonical source needs to be attached.
-- **Crypto Eri, On The Chain, Clubhouse, and other community media** — historical leads requiring individual source verification.
+See the [canonical engagement registry](data/engagement-registry.json) and [featured institutional interviews](README.md#podcasts-and-interviews) for documented appearances. Unresolved and low-relevance media leads are not listed publicly.
 
 ## Scope and evidence policy
 

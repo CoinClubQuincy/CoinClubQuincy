@@ -25,8 +25,4 @@ The XDC ecosystem has also publicly described Jones's developer-ecosystem and te
 - **FinTech Magazine** — published contributor and technical author.
 - **Nasdaq / XDC publication** — public article attribution is preserved through the XDC-hosted publication record.
 
-## Community reception and independent introductions
-
-The Ray Fuentes description “a prominent public speaker” and the June 2021 Reddit comment describing Jones as “probably one of the most informed guys i’ve seen” are candidate records for independent media and community reception. Their exact canonical URLs must be attached before they are treated as verified public recognition.
-
 Recognition is not inflated: a mention is not automatically an endorsement, an invitation is not completed participation, and technical attribution is not production adoption.

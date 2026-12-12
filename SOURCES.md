@@ -18,6 +18,9 @@
 6. Record unresolved or inaccessible sources in the private research backlog.
 7. Distinguish a submitted contribution from an accepted contribution, a fork from production adoption, and an event listing from completed participation.
 
+8. Prioritize institutionally attributable, professionally relevant technical, academic, and business engagements over audience size. Exclude speculative promotion, price-prediction content, sensationalist media, anonymous praise, and unresolved independent-host leads from public portfolio records. A documented technical interview may remain as an appearance without implying endorsement or institutional recognition.
+9. Evaluate reputational concerns against reliable evidence; editorial exclusion is not an assertion of misconduct. Keep excluded research leads off the public portfolio.
+
 ## Identity reconciliation
 
 Search and reconcile Roland Quincy Jones, R. Quincy Jones, Roland Q. Jones, YourBroQuincy, CoinClubQuincy, CoinClubCrypto, QuincyChillBro, and QCloud-DevOps.
