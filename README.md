@@ -3,7 +3,9 @@
 **Founder · Software Architect · Developer Relations · Published Author · Public Speaker**  
 Phoenix, Arizona · Professional software development since 2018
 
-[LinkedIn](https://www.linkedin.com/in/quincy-jones-456b97160/) · [Bureauify](https://bureauify.com) · [Executive résumé (PDF)](assets/R-Quincy-Jones-Executive-Resume.pdf)
+[LinkedIn](https://www.linkedin.com/in/quincy-jones-456b97160/) · [GitHub](https://github.com/CoinClubQuincy) · [Medium](https://medium.com/@quincyj) · [YouTube](https://www.youtube.com/@YourBroQuincy) · [X](https://x.com/YourBroQuincy) · [Developer Forum](https://www.xdc.dev/yourbroquincy) · [Qwoted](https://app.qwoted.com/sources/quincy-jones)
+
+[Bureauify](https://bureauify.com) · [Bureauify Publication](https://medium.com/bureauify) · [Executive Résumé](https://github.com/CoinClubQuincy/CoinClubQuincy/blob/master/assets/R-Quincy-Jones-Executive-Resume.pdf)
 
 I build systems that make complex institutions and computing environments easier to understand and operate, with an emphasis on human augmentation, explicit authority and verifiable outcomes.
 
