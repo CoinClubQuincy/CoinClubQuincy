@@ -9,20 +9,49 @@ Phoenix, Arizona · Professional software development since 2018
 
 I build systems that make complex institutions and computing environments easier to understand and operate, with an emphasis on human augmentation, explicit authority and verifiable outcomes.
 
+## Professional Experience
+
+### Bureauify — Founder & Principal Engineer
+
+**2026–Present · Government Intelligence & Applied AI**
+
+Founded and engineered a government intelligence platform aggregating over 100 million public records, according to company figures. Focused on information accessibility, search infrastructure, AI-assisted workflows and automation designed to augment human capabilities.
+
+[Website](https://bureauify.com) · [Technical Documentation](https://docs.bureauify.com) · [Publication](https://medium.com/bureauify)
+
+### XDC Foundation — Software Engineering & Developer Relations
+
+**2021–Present · Distributed Systems & Enterprise Technology**
+
+Developed cloud infrastructure, SDKs, smart contracts and technical standards while supporting enterprise integrations and developer ecosystems. Represented the organization through international conferences, institutional publications, technical workshops and hackathon judging.
+
+[Technical Publications](https://www.xdc.dev/yourbroquincy) · [Foundation Attribution](https://xdc.org/articles/vantage-point-growing-developer)
+
+### AZ Crown Investments — Cloud Development & Financial Systems
+
+**2019–2021 · Private Equity & Financial Technology**
+
+Worked across private equity, lending, underwriting and financial analysis while developing technology for portfolio companies. Focused on AWS infrastructure, cloud migrations, serverless applications and financial process automation.
+
+### Lift Locker — Freelance Full-Stack Developer
+
+**2018–2019 · Independent Software Development**
+
+Developed employee-management software incorporating databases, cloud infrastructure and mapping services. Managed application development, deployment and technical handoff.
+
+[Source Code](https://github.com/CoinClubQuincy/Lift-Locker)
+
+### WallApp — Founder & Product Developer
+
+**2018–2020 · Experimental Hardware Startup**
+
+Founded an experimental consumer hardware startup developing a smartphone-integrated wallet, raised $10,000 in initial funding, hired a small team and developed a working prototype. Completed an early-stage entrepreneurial cycle spanning product conceptualization, fundraising, hiring, hardware and software development, and subsequent fundraising efforts before discontinuing the venture after being unable to secure additional capital.
+
 ## Career & credentials
 
 <table>
 <tr>
-<td valign="top" width="50%">
-<h3>Professional experience</h3>
-<ul>
-<li><strong><a href="https://bureauify.com">Bureauify</a></strong> — Founder &amp; Principal Engineer (2026–present). Government intelligence, search and automation.</li>
-<li><strong>XDC Foundation</strong> — Engineering &amp; Developer Relations (2021–present). Cloud infrastructure, SDKs, standards and developer ecosystems. <a href="https://xdc.org/articles/vantage-point-growing-developer">Lead Solidity Developer attribution</a> · <a href="https://hol.org/hederaai">Lead Developer Relations attribution</a>.</li>
-<li><strong>AZ Crown Investments</strong> — Cloud Development &amp; Financial Systems (2019–2021). Private equity, lending, underwriting and AWS systems.</li>
-<li><strong><a href="https://github.com/CoinClubQuincy/Lift-Locker">Lift Locker</a></strong> — Freelance Full-Stack Developer (2018–2019).</li>
-</ul>
-</td>
-<td valign="top" width="50%">
+<td valign="top" colspan="2">
 <h3>Professional certifications</h3>
 <ul>
 <li>AWS Certified Solutions Architect – Associate</li>
