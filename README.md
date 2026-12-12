@@ -19,7 +19,9 @@ I build intelligence infrastructure and developer-facing software that makes com
 
 ## On this page
 
-[Selected public works](#selected-public-works) · [Bureauify](#bureauify) · [Career history](#professional-experience-and-biography) · [Engineering](#engineering-portfolio) · [Competencies](#technical-competencies) · [Developer relations](#developer-relations) · [Media](#podcasts-and-interviews) · [Publications](#publications-and-technical-writing) · [Recognition](#recognition-and-third-party-mentions) · [Credentials](#education-and-credentials) · [Philosophy](#intellectual-history-and-engineering-philosophy)
+[Career highlights](#career-highlights) · [Selected public works](#selected-public-works) · [Bureauify](#bureauify) · [Career history](#professional-experience-and-biography) · [Recognition](#recognition-and-third-party-mentions) · [Developer relations](#developer-relations) · [External publications](#major-external-publications) · [Certifications](#professional-certifications) · [Media](#podcasts-and-interviews) · [Competencies](#technical-competencies) · [Engineering portfolio](#engineering-portfolio) · [Contributions](#open-source-and-technical-contributions) · [Technical writing](#additional-technical-publications-and-proposals) · [Philosophy](#intellectual-history-and-engineering-philosophy) · [Historical projects](#additional-historical-projects) · [Public presence](#public-presence-and-media-information)
+
+Sections are arranged by professional significance, from flagship work and institutional accomplishments to supporting technical and historical records.
 
 ## Selected Public Works
 
@@ -69,29 +71,138 @@ As founder and principal engineer, I work across product architecture, data inge
 
 ## Professional experience and biography
 
-### Early entrepreneurship and application development
+### Bureauify, ARC and NetRunner — 2026 onward
 
-My early professional direction grew out of application development, startup experimentation, wallet projects and freelance work. I attended Arizona State University and explored entrepreneurship through Venture Devils. Exact early project dates and program participation remain subject to historical source reconciliation.
-
-### Lift Locker — Freelance full-stack developer, 2018–2019
-
-Developed employee-management application software involving work and job tracking, SQL, cloud hosting and mapping integrations. The engagement included handoff to incoming developers. [Public project repository](https://github.com/CoinClubQuincy/Lift-Locker).
-
-### AZ Crown Investments — Cloud development and financial systems, 2019–2021
-
-Worked in a private-equity and lending environment, connecting software engineering with underwriting, credit analysis, financial operations and business evaluation. Responsibilities included migration of legacy lending workflows toward AWS, serverless applications, databases, deployment pipelines and infrastructure work for acquired businesses. Employment history is based on my professional records; confidential employer artifacts are not reproduced.
-
-### Cloud engineering and formal AWS study
-
-Developed practical AWS expertise across infrastructure provisioning, cloud migration, serverless development, databases, APIs, deployment pipelines and identity systems. Earned three AWS Associate certifications, recorded individually below. [CloudFormation library](https://github.com/CoinClubQuincy/AWS-CloudFormation-Infrastructure-Library).
+My current work brings together institutional information retrieval, governed automation and human–AI collaboration. The through-line across my career is making complex systems understandable, controllable and useful.
 
 ### XDC Foundation — Engineering and Developer Relations, beginning 2021
 
 Worked across AWS infrastructure, distributed systems, node and network operations, smart-contract standards, SDKs, developer tooling, partner integrations, technical education and public communication. My work combines engineering with the ability to translate complex technical constraints into usable guidance for developers and institutions. [Developer forum](https://www.xdc.dev/yourbroquincy) · [Python SDK](https://github.com/CoinClubQuincy/XDC_Python_SDK_V1) · [Hedera organizer's role attribution](https://hol.org/hederaai).
 
-### Bureauify, ARC and NetRunner — 2026 onward
+### AZ Crown Investments — Cloud development and financial systems, 2019–2021
 
-My current work brings together institutional information retrieval, governed automation and human–AI collaboration. The through-line across my career is making complex systems understandable, controllable and useful.
+Worked in a private-equity and lending environment, connecting software engineering with underwriting, credit analysis, financial operations and business evaluation. Responsibilities included migration of legacy lending workflows toward AWS, serverless applications, databases, deployment pipelines and infrastructure work for acquired businesses. Employment history is based on my professional records; confidential employer artifacts are not reproduced.
+
+### Lift Locker — Freelance full-stack developer, 2018–2019
+
+Developed employee-management application software involving work and job tracking, SQL, cloud hosting and mapping integrations. The engagement included handoff to incoming developers. [Public project repository](https://github.com/CoinClubQuincy/Lift-Locker).
+
+### Cloud engineering and formal AWS study
+
+Developed practical AWS expertise across infrastructure provisioning, cloud migration, serverless development, databases, APIs, deployment pipelines and identity systems. Earned three AWS Associate certifications, recorded individually below. [CloudFormation library](https://github.com/CoinClubQuincy/AWS-CloudFormation-Infrastructure-Library).
+
+### Early entrepreneurship and application development
+
+My early professional direction grew out of application development, startup experimentation, wallet projects and freelance work. Exact early project dates remain subject to historical source reconciliation.
+
+## Recognition and third-party mentions
+
+### Institutional press and technical spokesperson work
+
+- **October 11, 2021 — International SDK launch:** Quoted as an XDC Foundation developer in the announcement of multiplatform SDKs for iOS, Android, .NET, Java and Go, explaining how the tools simplify integration for application developers. [ACCESSWIRE release](https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/xdc-network-launches-sdks-to-provide-ios-android-and-java-developers-e-667512) · [CryptoNinjas coverage](https://www.cryptoninjas.net/2021/10/11/enterprise-grade-hybrid-blockchain-xdc-network-unveils-new-multi-platform-sdk/) · [Qwoted attribution](https://app.qwoted.com/sources/quincy-jones). These are related sources for the same launch, not three separate accolades.
+- **May 4, 2023 — Consensus coverage:** XDC’s published recap credits my hands-on coding demonstrations alongside Arturo Cantera and my protocol presentation with Princeton professor Pramod Viswanath, including a discussion of automation at scale. [Organizational event recap](https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023).
+- **XDC Foundation — SDK attribution:** The Foundation’s official GitHub organization features its Python SDK forked from my repository. [Foundation organization](https://github.com/xdcfoundation) · [Original SDK](https://github.com/CoinClubQuincy/XDC_Python_SDK_V1). This documents technical provenance, not production adoption.
+
+### Attributed recognition
+
+- **FinTech Magazine, February 5, 2022 — author biography:** “well-suited to break down the fundamentals of blockchain-based technologies for general audiences.” [Original publication](https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-for-nfts-in-finance-and-trade).
+- **Ray Fuentes, September 3, 2024 — independent host introduction:** “a leading Software Developer and blockchain expert.” [Original interview description](https://www.youtube.com/watch?v=ibt4xDTNu3k).
+- **Genfinity, February 2025 — independent podcast introduction:** “top developer Quincy Jones.” [Original episode](https://open.spotify.com/episode/7Fa7uwFewcr1Y59ARXb6vj).
+- **XDC developer workshop organizer, November 2022 — professional acknowledgment:** “Quincy is a prominent developer in the XDC ecosystem”. [Original announcement](https://www.xdc.dev/tpada13/developer-workshop-3-functional-nft-use-cases-5496). The workshop was postponed; this is recognition, not a completed appearance.
+- **XDC Network — official biography:** “His ability to educate and articulate has contributed to his popularity in the crypto space.” [Organizational source](https://xinfin.io/about). Only the quoted passage is relied upon.
+- **XDC Network, 2023 — technical attribution:** Organizational coverage credits my reusable smart-contract templates with supporting the developer ecosystem. [Original article](https://xdc.org/articles/vantage-point-growing-developer).
+- **Genfinity, September 2026 — independent coverage:** The article describes my argument about adoption and reports that the host carried that point into a later segment with HashPack's Fil. [Original article](https://genfinity.io/2026/09/10/cross-chain-builder-spotlight-xdc-algorand-hedera-builders-interview/).
+
+- **Hedera / Hashgraph Online, May 2025 — institutional selection:** Listed as an expert judge for OpenConvAI. [Official source](https://hol.org/hederaai).
+- **Nasdaq, March 2022 — published contributor:** The original article credits R. Quincy Jones and its author biography describes his cloud-development and public-education background. [Original source](https://www.nasdaq.com/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts).
+- **FinTech Magazine, February 2022 — published contributor:** Author of an opinion article on finance and trade. [Original publication](https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-for-nfts-in-finance-and-trade).
+- **Atul Khekade, XDC Network cofounder, October 23, 2023 — public comment on batched-assets article:** “always a good read!” [Original discussion](https://www.xdc.dev/yourbroquincy/how-nfts-can-be-batched-creating-new-markets-for-batched-assets-4f7a). This is an informal acknowledgment, not an award or formal recommendation.
+- **XDC Foundation, November 2021 — interview attribution:** Foundation-hosted recording acknowledges the role of Quincy Jones in interviewing Professor Viswanath. [Recording](https://www.youtube.com/watch?v=jVkm4N2c2N4).
+
+## Developer Relations
+
+My developer-facing work includes technical escalation, SDK and documentation development, ecosystem support, workshops, founder and partner communication, architectural guidance, presentations and technical education.
+
+### Conferences and public speaking
+
+- **CoinDesk Consensus, 2023:** Co-presented the XDC 2.0 update with Princeton professor Pramod Viswanath. [Event coverage](https://finance.yahoo.com/news/xdc-network-makes-splash-consensus-140000099.html).
+- **Ripple APEX XRPL Developer Summit, 2021:** Recorded technical presentation. [Full talk](https://www.youtube.com/watch?v=Y9QzqlZbxeA).
+- **ETHDenver 2024:** The event video catalog lists *The Future of Tokenization and the Demand for Cryptocurrency*, a 22-minute presentation attributed to me. [Event video catalog](https://streameth.org/ethereum-denver/ethdenver-2024?tab=videos&v=yt-LnhEa-lzBEc) (the catalog lists the talk; the linked player selection is not verified as the specific recording).
+- **onXDC Live, August 25–26, 2023:** Three separately scheduled sessions: *Diving into the Future: Unleashing dApps Potential on the XDC Network*; *Scaling Beyond Limits: XDC’s Enterprise Solution for a Transformed World*, with Ray Fuentes and John McBee; and *My XDC Journey: A Story of Vision, Choice, and the Blockchain Frontier*. [Organizer’s agenda](https://www.onxdc.io/events) · [Distributed event announcement](https://u.today/press-releases/the-countdown-has-begun-to-the-most-disruptive-blockchain-event-of-2023-4-weeks-to). The agenda establishes scheduled roles, not independent proof of completion.
+- **XDC Foundation Community Voices, November 2021:** Interviewed Professor Pramod Viswanath. [Foundation recording](https://www.youtube.com/watch?v=jVkm4N2c2N4).
+
+### Hackathons, judging and mentorship
+
+- **Hedera OpenConvAI Hackathon Demo Day, May 20–21, 2025:** Listed on the expert judging panel as Lead Developer Relations at XDC Foundation. [Official organizer](https://hol.org/hederaai) · [Independent coverage](https://genfinity.io/2025/05/29/hedera-may-2025-developments/).
+
+## Major external publications
+
+- **March 17, 2022 — Nasdaq: [The Key to Bringing DeFi to the Masses May Lie in NFTs](https://www.nasdaq.com/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts).** Guest contribution examining how tokenized financial instruments might bring familiar financial concepts into decentralized finance. [XDC-hosted version](https://xdc.org/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts).
+
+- **February 5, 2022 — FinTech Magazine: [Real-World Use Cases for NFTs in Finance and Trade](https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-for-nfts-in-finance-and-trade).** Analysis of digital ownership, tokenization and trade finance.
+
+- **December 12, 2022 — TabbFORUM: [Why You Shouldn't Be Afraid of Digitization](https://xdc.org/articles/why-you-shouldnt-be-afraid-of-digitization).** Coauthored with Billy Sebell; examines digitization and financial infrastructure. XDC's republication identifies TabbFORUM as the original publisher; original TabbFORUM URL remains unresolved.
+
+- **April 28, 2022 — Medium: [The Commodification of Data with the XDC Network](https://medium.com/@quincyj/the-commodification-of-data-with-the-xdc-network-builditonxdc-b02eedd50b0b).** Explores tokenized data, rights management and private/hybrid network concepts.
+
+- **January 19, 2023 — [Web3 and the Modern Economy](https://xdc.org/articles/web3-and-the-modern-economy-covered-by-quincy-jones).** Discusses the potential consequences of distributed technology for digital economies and financial services.
+
+- **February 8, 2022 — [Storing & Accessing Private Data on the Blockchain with an NFT](https://xdc.org/articles/storing--accessing-private-data-on-the-blockchain).** Historical exploration of token-based access control on hybrid networks; not presented as current security guidance.
+
+## Professional certifications
+
+### AWS Associate certifications — previously earned
+
+| Certification | Public credential ID | Verification |
+|---|---|---|
+| AWS Certified Solutions Architect – Associate | `732WH5TK3BR1QVKJ` | [AWS verification](https://aws.amazon.com/verification) |
+| AWS Certified Developer – Associate | `ZN1GF04KMMV4QGWH` | [AWS verification](https://aws.amazon.com/verification) |
+| AWS Certified SysOps Administrator – Associate | `MVQ2S9B2P2411MSB` | [AWS verification](https://aws.amazon.com/verification) |
+
+[Public LinkedIn credential record](https://www.linkedin.com/in/quincy-jones-456b97160/). These are previously earned qualifications; current active status is not claimed. The identifiers are public verification numbers, not AWS access credentials.
+
+## Podcasts and interviews
+
+### Institutional and professional media
+
+The appearances below are prioritized by professional affiliation, technical substance and independently documented industry activity rather than audience size.
+
+**Ray Fuentes — fintech media and partnerships:** Former Linqto community manager, as identified in the [2023 conference program](https://www.onxdc.io/events), and independent media entrepreneur ([professional profile](https://rayfuentes.io/), [published career history](https://rayfuentes.io/from-setback-to-scale-what-i-built-after-linqto-and-why-im-taking-a-step-back/)). Our recorded discussions cover tokenization, financial infrastructure, regulation and institutional adoption.
+
+- September 3, 2024 — [XDC & Blockchain's Future: Live Q&A](https://www.youtube.com/watch?v=ibt4xDTNu3k).
+- July 3, 2025 (publication date) — [Tokenization, DeFi and the Future of On-Chain Finance](https://www.youtube.com/watch?v=671fERB-T3c), recorded at XRP Las Vegas; discussed lending, collateralization and financial infrastructure.
+- June 2026 — [AI, Tokenization, Regulation and Liquidity](https://www.youtube.com/watch?v=jQ8gHvvP0-o).
+
+**Trevor Talley — Just Shilling / The Crypto Recruiters:** Talley publicly confirmed our interview and shared its episode link ([host-shared link](https://lnkd.in/eTZ5uPrf); destination not independently resolved). The program has a corroborated professional footprint: the [MiCA Crypto Alliance](https://www.micacryptoalliance.com/news/juan-ignacio-ibanez-interviewed-by-just-shilling) and [Viska Digital](https://viskadigital.com/en/articles/navigating-the-noise-risk-volatility-and-the-evolv) document interviews with their technical committee member and CEO respectively. Those other interviews establish the program’s institutional context, not endorsements of me.
+
+**Genfinity — industry media and institutional discussions:**
+
+- August 2026 — [Cross-Chain Builder Spotlight](https://genfinity.io/2026/09/10/cross-chain-builder-spotlight-xdc-algorand-hedera-builders-interview/). Discussed institutional accountability, adoption and the need to make technical risk understandable; published coverage dated September 10.
+- June 7, 2024 — [Future of Trade Finance, Consensus 2024](https://www.youtube.com/watch?v=NajSHsjri34). Discussed tokenization and trade-finance infrastructure in a recorded interview.
+- June 13, 2024 — [Exploring Tenity's XDC Accelerator Program](https://genfinity.io/2024/06/13/opportunity-awaits-exploring-tenitys-xdc-accelerator-program/). Joined Tenity managing partner Jonas Thürig and ecosystem representatives to discuss the startup program and financial applications.
+- June 14, 2024 — [Five Years of XDC Network's Impact](https://genfinity.io/2024/06/14/recent-updates-celebrating-five-years-of-xdc-networks-impact/). Provided an update on XDC 2.0 security and auditability. May overlap the Consensus interview above; not counted as a separate event without further reconciliation.
+- May 30, 2024 — [Fathom Protocol: Exploring Tokenized Assets](https://genfinity.io/2024/05/30/fathom-protocol-exploring-the-uncharted-territories-of-tokenized-assets-on-xdc/). Discussed tokenization and private-network infrastructure alongside ecosystem participants.
+- February 4, 2025 — [Tokenization, Real-World Adoption and the Future of Digital Assets](https://open.spotify.com/episode/7Fa7uwFewcr1Y59ARXb6vj). Panel on enterprise adoption and financial infrastructure.
+- September 2025 — [Breaking Ecosystem Siloes](https://xdc.org/articles/xdc-weekly-sep-21). Joined Book.io and Cask Capital representatives in a cross-ecosystem discussion of digital media, tokenized assets and trade finance, hosted by TateOnChain. Organizational recap published September 29.
+- January 19–25, 2025 — [XDC Weekly recap](https://xdc.org/articles/xdc-weekly-jan-19). Organizational coverage of a panel on adoption and tokenization; episode date and possible overlap with other podcast records remain to be reconciled.
+
+**Additional recorded interviews:**
+
+- May 14, 2026 — [Miami Consensus interview](https://www.youtube.com/watch?v=_LbwhQScHbk), published by REDausen / XDC Network.
+- 2024 — [Jake Claver interview announcement and clip](https://www.linkedin.com/posts/jacobclaver_xdc-xlm-xrp-activity-7160340787765858304-N-6y). Discussion of digital assets and financial technology; [host's archive](https://www.jakeclaver.com/updates/page/154/).
+
+## Technical competencies
+
+| Discipline | Evidence |
+|---|---|
+| Cloud infrastructure and infrastructure as code | [AWS library](https://github.com/CoinClubQuincy/AWS-CloudFormation-Infrastructure-Library), [Bureauify](https://bureauify.com) |
+| Search and institutional data | [Bureauify](https://bureauify.com) |
+| Governed automation and authorization | [ARC](https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server), [delegated authority writing](https://www.xdc.dev/yourbroquincy/delegated-authorities-notarizing-identities-on-the-xdc-network-builditonxdc-49fd) |
+| Local-first human–AI interaction | [NetRunner](https://github.com/CoinClubQuincy/Netrunner) |
+| Distributed systems and developer APIs | [CoinClub Framework](https://github.com/CoinClubQuincy/CoinClub_Framework), [XDC SDK](https://github.com/CoinClubQuincy/XDC_Python_SDK_V1) |
+| Financial architecture and technical standards | [XRC-SHARES](https://github.com/CoinClubQuincy/XRC-SHARES), [Nasdaq article](https://www.nasdaq.com/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts) |
+| Dynamic interfaces | [IML](https://github.com/CoinClubQuincy/Contract_Interface_Model_Language) (architectural direction) |
+| Technical education | [Developer articles](https://www.xdc.dev/yourbroquincy), [APEX talk](https://www.youtube.com/watch?v=Y9QzqlZbxeA) |
 
 ## Engineering portfolio
 
@@ -129,87 +240,14 @@ My current work brings together institutional information retrieval, governed au
 - [ContractLedger](https://github.com/CoinClubQuincy/ContractLedger) — contract ledger experimentation.
 - [Non-Financial Smart Contracts](https://github.com/CoinClubQuincy/Non-Financial-SmartContracts) — exploration of non-financial contract applications.
 
-### Additional historical work
+## Open-source and technical contributions
 
-- [YouTube Content Engine](https://github.com/CoinClubQuincy/Youtube_Content_Engine) — content-engine project.
-- [AI-Code](https://github.com/CoinClubQuincy/AI-Code) — archived AI-related code project.
-- [Vocabulary](https://github.com/CoinClubQuincy/Vocabulary) — vocabulary project.
-- [XDC Lemonade Stand](https://github.com/CoinClubQuincy/XDC-LemonadeStand) — historical developer workshop example, not a featured work.
+- [XDC Python SDK](https://github.com/CoinClubQuincy/XDC_Python_SDK_V1) — public developer-library work.
+- [XRC-SHARES proposal](https://www.xdc.dev/yourbroquincy/a-new-xip-proposal-to-tokenize-dapps-with-dividend-yielding-tokens-on-the-xdc-network-5659) — proposed standard.
+- [Developer education and documentation](https://www.xdc.dev/yourbroquincy) — articles, examples and public technical discussions.
+- [MyEtherWallet issue #3444](https://github.com/MyEtherWallet/MyEtherWallet/issues/3444) — historical integration proposal; submission does not establish acceptance.
 
-Historical entries identify the repository or documented project direction. A listing does not assert current maintenance, production readiness, audited security or adoption.
-
-## Technical competencies
-
-| Discipline | Evidence |
-|---|---|
-| Cloud infrastructure and infrastructure as code | [AWS library](https://github.com/CoinClubQuincy/AWS-CloudFormation-Infrastructure-Library), [Bureauify](https://bureauify.com) |
-| Search and institutional data | [Bureauify](https://bureauify.com) |
-| Governed automation and authorization | [ARC](https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server), [delegated authority writing](https://www.xdc.dev/yourbroquincy/delegated-authorities-notarizing-identities-on-the-xdc-network-builditonxdc-49fd) |
-| Local-first human–AI interaction | [NetRunner](https://github.com/CoinClubQuincy/Netrunner) |
-| Distributed systems and developer APIs | [CoinClub Framework](https://github.com/CoinClubQuincy/CoinClub_Framework), [XDC SDK](https://github.com/CoinClubQuincy/XDC_Python_SDK_V1) |
-| Financial architecture and technical standards | [XRC-SHARES](https://github.com/CoinClubQuincy/XRC-SHARES), [Nasdaq article](https://www.nasdaq.com/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts) |
-| Dynamic interfaces | [IML](https://github.com/CoinClubQuincy/Contract_Interface_Model_Language) (architectural direction) |
-| Technical education | [Developer articles](https://www.xdc.dev/yourbroquincy), [APEX talk](https://www.youtube.com/watch?v=Y9QzqlZbxeA) |
-
-## Developer Relations
-
-My developer-facing work includes technical escalation, SDK and documentation development, ecosystem support, workshops, founder and partner communication, architectural guidance, presentations and technical education.
-
-### Conferences and public speaking
-
-- **CoinDesk Consensus, 2023:** Co-presented the XDC 2.0 update with Princeton professor Pramod Viswanath. [Event coverage](https://finance.yahoo.com/news/xdc-network-makes-splash-consensus-140000099.html).
-- **Ripple APEX XRPL Developer Summit, 2021:** Recorded technical presentation. [Full talk](https://www.youtube.com/watch?v=Y9QzqlZbxeA).
-- **ETHDenver 2024:** The event video catalog lists *The Future of Tokenization and the Demand for Cryptocurrency*, a 22-minute presentation attributed to me. [Event video catalog](https://streameth.org/ethereum-denver/ethdenver-2024?tab=videos&v=yt-LnhEa-lzBEc) (the catalog lists the talk; the linked player selection is not verified as the specific recording).
-- **onXDC Live, August 25–26, 2023:** Three separately scheduled sessions: *Diving into the Future: Unleashing dApps Potential on the XDC Network*; *Scaling Beyond Limits: XDC’s Enterprise Solution for a Transformed World*, with Ray Fuentes and John McBee; and *My XDC Journey: A Story of Vision, Choice, and the Blockchain Frontier*. [Organizer’s agenda](https://www.onxdc.io/events) · [Distributed event announcement](https://u.today/press-releases/the-countdown-has-begun-to-the-most-disruptive-blockchain-event-of-2023-4-weeks-to). The agenda establishes scheduled roles, not independent proof of completion.
-- **XDC Foundation Community Voices, November 2021:** Interviewed Professor Pramod Viswanath. [Foundation recording](https://www.youtube.com/watch?v=jVkm4N2c2N4).
-
-### Hackathons, judging and mentorship
-
-- **Hedera OpenConvAI Hackathon Demo Day, May 20–21, 2025:** Listed on the expert judging panel as Lead Developer Relations at XDC Foundation. [Official organizer](https://hol.org/hederaai) · [Independent coverage](https://genfinity.io/2025/05/29/hedera-may-2025-developments/).
-
-## Podcasts and interviews
-
-### Institutional and professional media
-
-The appearances below are prioritized by professional affiliation, technical substance and independently documented industry activity rather than audience size.
-
-**Ray Fuentes — fintech media and partnerships:** Former Linqto community manager, as identified in the [2023 conference program](https://www.onxdc.io/events), and independent media entrepreneur ([professional profile](https://rayfuentes.io/), [published career history](https://rayfuentes.io/from-setback-to-scale-what-i-built-after-linqto-and-why-im-taking-a-step-back/)). Our recorded discussions cover tokenization, financial infrastructure, regulation and institutional adoption.
-
-- September 3, 2024 — [XDC & Blockchain's Future: Live Q&A](https://www.youtube.com/watch?v=ibt4xDTNu3k).
-- July 3, 2025 (publication date) — [Tokenization, DeFi and the Future of On-Chain Finance](https://www.youtube.com/watch?v=671fERB-T3c), recorded at XRP Las Vegas; discussed lending, collateralization and financial infrastructure.
-- June 2026 — [AI, Tokenization, Regulation and Liquidity](https://www.youtube.com/watch?v=jQ8gHvvP0-o).
-
-**Trevor Talley — Just Shilling / The Crypto Recruiters:** Talley publicly confirmed our interview and shared its episode link ([host-shared link](https://lnkd.in/eTZ5uPrf); destination not independently resolved). The program has a corroborated professional footprint: the [MiCA Crypto Alliance](https://www.micacryptoalliance.com/news/juan-ignacio-ibanez-interviewed-by-just-shilling) and [Viska Digital](https://viskadigital.com/en/articles/navigating-the-noise-risk-volatility-and-the-evolv) document interviews with their technical committee member and CEO respectively. Those other interviews establish the program’s institutional context, not endorsements of me.
-
-**Genfinity — industry media and institutional discussions:**
-
-- August 2026 — [Cross-Chain Builder Spotlight](https://genfinity.io/2026/09/10/cross-chain-builder-spotlight-xdc-algorand-hedera-builders-interview/). Discussed institutional accountability, adoption and the need to make technical risk understandable; published coverage dated September 10.
-- June 7, 2024 — [Future of Trade Finance, Consensus 2024](https://www.youtube.com/watch?v=NajSHsjri34). Discussed tokenization and trade-finance infrastructure in a recorded interview.
-- June 13, 2024 — [Exploring Tenity's XDC Accelerator Program](https://genfinity.io/2024/06/13/opportunity-awaits-exploring-tenitys-xdc-accelerator-program/). Joined Tenity managing partner Jonas Thürig and ecosystem representatives to discuss the startup program and financial applications.
-- June 14, 2024 — [Five Years of XDC Network's Impact](https://genfinity.io/2024/06/14/recent-updates-celebrating-five-years-of-xdc-networks-impact/). Provided an update on XDC 2.0 security and auditability. May overlap the Consensus interview above; not counted as a separate event without further reconciliation.
-- May 30, 2024 — [Fathom Protocol: Exploring Tokenized Assets](https://genfinity.io/2024/05/30/fathom-protocol-exploring-the-uncharted-territories-of-tokenized-assets-on-xdc/). Discussed tokenization and private-network infrastructure alongside ecosystem participants.
-- February 4, 2025 — [Tokenization, Real-World Adoption and the Future of Digital Assets](https://open.spotify.com/episode/7Fa7uwFewcr1Y59ARXb6vj). Panel on enterprise adoption and financial infrastructure.
-- September 2025 — [Breaking Ecosystem Siloes](https://xdc.org/articles/xdc-weekly-sep-21). Joined Book.io and Cask Capital representatives in a cross-ecosystem discussion of digital media, tokenized assets and trade finance, hosted by TateOnChain. Organizational recap published September 29.
-- January 19–25, 2025 — [XDC Weekly recap](https://xdc.org/articles/xdc-weekly-jan-19). Organizational coverage of a panel on adoption and tokenization; episode date and possible overlap with other podcast records remain to be reconciled.
-
-**Additional recorded interviews:**
-
-- May 14, 2026 — [Miami Consensus interview](https://www.youtube.com/watch?v=_LbwhQScHbk), published by REDausen / XDC Network.
-- 2024 — [Jake Claver interview announcement and clip](https://www.linkedin.com/posts/jacobclaver_xdc-xlm-xrp-activity-7160340787765858304-N-6y). Discussion of digital assets and financial technology; [host's archive](https://www.jakeclaver.com/updates/page/154/).
-
-## Publications and technical writing
-
-### External publications
-
-- **March 17, 2022 — Nasdaq: [The Key to Bringing DeFi to the Masses May Lie in NFTs](https://www.nasdaq.com/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts).** Guest contribution examining how tokenized financial instruments might bring familiar financial concepts into decentralized finance. [XDC-hosted version](https://xdc.org/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts).
-- **February 5, 2022 — FinTech Magazine: [Real-World Use Cases for NFTs in Finance and Trade](https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-for-nfts-in-finance-and-trade).** Analysis of digital ownership, tokenization and trade finance.
-- **April 28, 2022 — Medium: [The Commodification of Data with the XDC Network](https://medium.com/@quincyj/the-commodification-of-data-with-the-xdc-network-builditonxdc-b02eedd50b0b).** Explores tokenized data, rights management and private/hybrid network concepts.
-
-- **December 12, 2022 — TabbFORUM: [Why You Shouldn't Be Afraid of Digitization](https://xdc.org/articles/why-you-shouldnt-be-afraid-of-digitization).** Coauthored with Billy Sebell; examines digitization and financial infrastructure. XDC's republication identifies TabbFORUM as the original publisher; original TabbFORUM URL remains unresolved.
-- **January 19, 2023 — [Web3 and the Modern Economy](https://xdc.org/articles/web3-and-the-modern-economy-covered-by-quincy-jones).** Discusses the potential consequences of distributed technology for digital economies and financial services.
-- **February 8, 2022 — [Storing & Accessing Private Data on the Blockchain with an NFT](https://xdc.org/articles/storing--accessing-private-data-on-the-blockchain).** Historical exploration of token-based access control on hybrid networks; not presented as current security guidance.
-
-### Technical articles and proposals
+## Additional technical publications and proposals
 
 - **2026 — [Crypto Feels Like Whatever People Are Doing](https://www.xdc.dev/yourbroquincy/crypto-feels-like-whatever-people-are-doing-1n4e):** Commentary on activity and application development.
 - **November 5, 2025 — [The New Frontier of XDC Subnets](https://www.xdc.dev/yourbroquincy/setting-up-xdc-subnets-14de):** Private network architecture and enterprise interoperability.
@@ -226,50 +264,23 @@ The appearances below are prioritized by professional affiliation, technical sub
 - **October 4, 2022 — [A New XIP Proposal to Tokenize DApps with Dividend Yielding Tokens](https://www.xdc.dev/yourbroquincy/a-new-xip-proposal-to-tokenize-dapps-with-dividend-yielding-tokens-on-the-xdc-network-5659):** Proposed dividend-yielding token architecture.
 - **June 2, 2022 — [Delegated Authorities & Notarizing Identities](https://www.xdc.dev/yourbroquincy/delegated-authorities-notarizing-identities-on-the-xdc-network-builditonxdc-49fd):** Delegated authorization and identity models.
 
-## Recognition and third-party mentions
+## Intellectual history and engineering philosophy
 
-### Institutional press and technical spokesperson work
+The progression of my work can be traced through dated public artifacts: early application delivery and cloud infrastructure; programmable financial systems and identity; AI and distributed data analysis in 2023; then institutional information retrieval, governed automation and dynamic interfaces. The emphasis is on legibility, human augmentation, explicit authority, independently verifiable execution and practical usefulness.
 
-- **October 11, 2021 — International SDK launch:** Quoted as an XDC Foundation developer in the announcement of multiplatform SDKs for iOS, Android, .NET, Java and Go, explaining how the tools simplify integration for application developers. [ACCESSWIRE release](https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/xdc-network-launches-sdks-to-provide-ios-android-and-java-developers-e-667512) · [CryptoNinjas coverage](https://www.cryptoninjas.net/2021/10/11/enterprise-grade-hybrid-blockchain-xdc-network-unveils-new-multi-platform-sdk/) · [Qwoted attribution](https://app.qwoted.com/sources/quincy-jones). These are related sources for the same launch, not three separate accolades.
-- **May 4, 2023 — Consensus coverage:** XDC’s published recap credits my hands-on coding demonstrations alongside Arturo Cantera and my protocol presentation with Princeton professor Pramod Viswanath, including a discussion of automation at scale. [Organizational event recap](https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023).
-- **XDC Foundation — SDK attribution:** The Foundation’s official GitHub organization features its Python SDK forked from my repository. [Foundation organization](https://github.com/xdcfoundation) · [Original SDK](https://github.com/CoinClubQuincy/XDC_Python_SDK_V1). This documents technical provenance, not production adoption.
+- **Intelligence is not authority.** Models can interpret and propose; consequential execution requires a separate authorization model.
+- **Production truth outranks promotional language.** Demonstrations, tests and deployed behavior are different evidence classes.
+- **Complex systems should become more legible.** Interfaces, search, documentation and developer education are engineering responsibilities.
+- **Automation should augment people.** The aim is to expand human capability while preserving responsibility and verification.
 
-### Attributed recognition
+## Additional historical projects
 
-- **FinTech Magazine, February 5, 2022 — author biography:** “well-suited to break down the fundamentals of blockchain-based technologies for general audiences.” [Original publication](https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-for-nfts-in-finance-and-trade).
-- **Ray Fuentes, September 3, 2024 — independent host introduction:** “a leading Software Developer and blockchain expert.” [Original interview description](https://www.youtube.com/watch?v=ibt4xDTNu3k).
-- **Genfinity, February 2025 — independent podcast introduction:** “top developer Quincy Jones.” [Original episode](https://open.spotify.com/episode/7Fa7uwFewcr1Y59ARXb6vj).
-- **XDC developer workshop organizer, November 2022 — professional acknowledgment:** “Quincy is a prominent developer in the XDC ecosystem”. [Original announcement](https://www.xdc.dev/tpada13/developer-workshop-3-functional-nft-use-cases-5496). The workshop was postponed; this is recognition, not a completed appearance.
-- **XDC Network — official biography:** “His ability to educate and articulate has contributed to his popularity in the crypto space.” [Organizational source](https://xinfin.io/about). Only the quoted passage is relied upon; the page contains an inaccurate education claim.
-- **XDC Network, 2023 — technical attribution:** Organizational coverage credits my reusable smart-contract templates with supporting the developer ecosystem. [Original article](https://xdc.org/articles/vantage-point-growing-developer).
-- **Genfinity, September 2026 — independent coverage:** The article describes my argument about adoption and reports that the host carried that point into a later segment with HashPack's Fil. [Original article](https://genfinity.io/2026/09/10/cross-chain-builder-spotlight-xdc-algorand-hedera-builders-interview/).
+- [YouTube Content Engine](https://github.com/CoinClubQuincy/Youtube_Content_Engine) — content-engine project.
+- [AI-Code](https://github.com/CoinClubQuincy/AI-Code) — archived AI-related code project.
+- [Vocabulary](https://github.com/CoinClubQuincy/Vocabulary) — vocabulary project.
+- [XDC Lemonade Stand](https://github.com/CoinClubQuincy/XDC-LemonadeStand) — historical developer workshop example, not a featured work.
 
-- **Hedera / Hashgraph Online, May 2025 — institutional selection:** Listed as an expert judge for OpenConvAI. [Official source](https://hol.org/hederaai).
-- **Nasdaq, March 2022 — published contributor:** The original article credits R. Quincy Jones and its author biography describes his cloud-development and public-education background. [Original source](https://www.nasdaq.com/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts).
-- **FinTech Magazine, February 2022 — published contributor:** Author of an opinion article on finance and trade. [Original publication](https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-for-nfts-in-finance-and-trade).
-- **Atul Khekade, XDC Network cofounder, October 23, 2023 — public comment on batched-assets article:** “always a good read!” [Original discussion](https://www.xdc.dev/yourbroquincy/how-nfts-can-be-batched-creating-new-markets-for-batched-assets-4f7a). This is an informal acknowledgment, not an award or formal recommendation.
-- **XDC Foundation, November 2021 — interview attribution:** Foundation-hosted recording acknowledges the role of Quincy Jones in interviewing Professor Viswanath. [Recording](https://www.youtube.com/watch?v=jVkm4N2c2N4).
-
-## Open-source and technical contributions
-
-- [XDC Python SDK](https://github.com/CoinClubQuincy/XDC_Python_SDK_V1) — public developer-library work.
-- [XRC-SHARES proposal](https://www.xdc.dev/yourbroquincy/a-new-xip-proposal-to-tokenize-dapps-with-dividend-yielding-tokens-on-the-xdc-network-5659) — proposed standard.
-- [Developer education and documentation](https://www.xdc.dev/yourbroquincy) — articles, examples and public technical discussions.
-- [MyEtherWallet issue #3444](https://github.com/MyEtherWallet/MyEtherWallet/issues/3444) — historical integration proposal; submission does not establish acceptance.
-
-## Education and credentials
-
-Attended Arizona State University; no degree is asserted.
-
-### AWS Associate certifications — previously earned
-
-| Certification | Public credential ID | Verification |
-|---|---|---|
-| AWS Certified Solutions Architect – Associate | `732WH5TK3BR1QVKJ` | [AWS verification](https://aws.amazon.com/verification) |
-| AWS Certified Developer – Associate | `ZN1GF04KMMV4QGWH` | [AWS verification](https://aws.amazon.com/verification) |
-| AWS Certified SysOps Administrator – Associate | `MVQ2S9B2P2411MSB` | [AWS verification](https://aws.amazon.com/verification) |
-
-[Public LinkedIn credential record](https://www.linkedin.com/in/quincy-jones-456b97160/). These are previously earned qualifications; current active status is not claimed. The identifiers are public verification numbers, not AWS access credentials.
+Historical entries identify the repository or documented project direction. A listing does not assert current maintenance, production readiness, audited security or adoption.
 
 ## Public presence and media information
 
@@ -281,14 +292,6 @@ I communicate about cloud architecture, distributed systems, information retriev
 - [Medium](https://medium.com/@quincyj) — independent writing.
 - [XDC developer forum](https://www.xdc.dev/yourbroquincy) — technical articles, discussion and standards.
 
-## Intellectual history and engineering philosophy
-
-The progression of my work can be traced through dated public artifacts: early application delivery and cloud infrastructure; programmable financial systems and identity; AI and distributed data analysis in 2023; then institutional information retrieval, governed automation and dynamic interfaces. The emphasis is on legibility, human augmentation, explicit authority, independently verifiable execution and practical usefulness.
-
-- **Intelligence is not authority.** Models can interpret and propose; consequential execution requires a separate authorization model.
-- **Production truth outranks promotional language.** Demonstrations, tests and deployed behavior are different evidence classes.
-- **Complex systems should become more legible.** Interfaces, search, documentation and developer education are engineering responsibilities.
-- **Automation should augment people.** The aim is to expand human capability while preserving responsibility and verification.
 
 ---
 
