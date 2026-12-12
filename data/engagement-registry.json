@@ -1,0 +1,609 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-11",
+  "description": "Canonical selected institutional engagements. One event/session per stable ID; source links are evidence, not additional events. Dates may be publication dates. No private correspondence URLs or contents are published.",
+  "records": [
+    {
+      "id": "apex-2021",
+      "organizer": "Ripple / XRPL Foundation",
+      "event": "APEX XRPL Developer Summit",
+      "date": "2021-09-29",
+      "city": "Las Vegas",
+      "primary_view": "speaking",
+      "role": "Technical speaker",
+      "verification": "recorded",
+      "public_sources": [
+        {
+          "label": "Presentation",
+          "url": "https://www.youtube.com/watch?v=Y9QzqlZbxeA"
+        }
+      ],
+      "evidence_note": "Organizer correspondence confirms completed speaking role."
+    },
+    {
+      "id": "xdc-community-voices-2021",
+      "organizer": "XDC Foundation",
+      "event": "Community Voices",
+      "date": "2021-11",
+      "city": null,
+      "primary_view": "media",
+      "role": "Interviewer — Princeton professor Pramod Viswanath",
+      "verification": "recorded",
+      "public_sources": [
+        {
+          "label": "Recording",
+          "url": "https://www.youtube.com/watch?v=jVkm4N2c2N4"
+        }
+      ]
+    },
+    {
+      "id": "xdc-build-2022",
+      "organizer": "XDC Foundation",
+      "event": "Build it on XDC developer discussion",
+      "date": "2022-08",
+      "city": null,
+      "primary_view": "speaking",
+      "role": "Named discussion leader",
+      "verification": "scheduled",
+      "public_sources": [
+        {
+          "label": "Announcement",
+          "url": "https://www.xdc.dev/lance/build-it-on-xdc-twitter-space-4na0"
+        }
+      ],
+      "evidence_note": "Completion not independently established."
+    },
+    {
+      "id": "xdc-workshop-2022",
+      "organizer": "XDC Foundation",
+      "event": "Functional NFT use cases workshop",
+      "date": "2022-11-22",
+      "city": null,
+      "primary_view": "speaking",
+      "role": "Scheduled presenter",
+      "verification": "postponed",
+      "public_sources": [
+        {
+          "label": "Announcement",
+          "url": "https://www.xdc.dev/tpada13/developer-workshop-3-functional-nft-use-cases-5496"
+        }
+      ],
+      "evidence_note": "Postponed; no completed talk claimed."
+    },
+    {
+      "id": "consensus-2023",
+      "organizer": "CoinDesk",
+      "event": "Consensus",
+      "date": "2023-04",
+      "city": "Austin",
+      "primary_view": "speaking",
+      "role": "Co-presenter with Princeton professor Pramod Viswanath; hands-on coding demonstrations",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Event recap",
+          "url": "https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023"
+        },
+        {
+          "label": "Press release",
+          "url": "https://finance.yahoo.com/news/xdc-network-makes-splash-consensus-140000099.html"
+        },
+        {
+          "label": "Conference interview",
+          "url": "https://xdc.org/articles/xdc-weekly-may-14"
+        }
+      ],
+      "topics": [
+        "XDC 2.0",
+        "automation at scale"
+      ]
+    },
+    {
+      "id": "web3athon-2023",
+      "organizer": "CoinDesk",
+      "event": "Web3athon",
+      "date": "2023-05-09",
+      "city": null,
+      "primary_view": "hackathons",
+      "role": "Developer workshop instructor",
+      "verification": "recorded",
+      "public_sources": [
+        {
+          "label": "Workshop",
+          "url": "https://www.youtube.com/watch?v=vSsZn-2rkTc"
+        }
+      ],
+      "topics": [
+        "Development environments",
+        "smart contracts",
+        "integration"
+      ]
+    },
+    {
+      "id": "onxdc-2023",
+      "organizer": "onXDC",
+      "event": "onXDC Live",
+      "date": "2023-08-25/26",
+      "city": "Austin",
+      "primary_view": "speaking",
+      "role": "Listed speaker, three sessions",
+      "verification": "scheduled",
+      "public_sources": [
+        {
+          "label": "Agenda",
+          "url": "https://www.onxdc.io/events"
+        },
+        {
+          "label": "Event release",
+          "url": "https://www.finanznachrichten.de/nachrichten-2023-08/59829420-blockchain-event-onxdc-live-debuts-in-austin-texas-on-august-25-26-015.htm"
+        }
+      ],
+      "evidence_note": "Contemporaneous presentation correspondence corroborates preparation; individual session completion not established.",
+      "topics": [
+        "Diving into the Future: Unleashing dApps Potential",
+        "Scaling Beyond Limits: Enterprise Solutions",
+        "My XDC Journey"
+      ]
+    },
+    {
+      "id": "ethtoronto-2023",
+      "organizer": "ETHToronto / Blockchain Futurist Conference",
+      "event": "ETH Toronto hackathon",
+      "date": "2023-08",
+      "city": "Toronto",
+      "primary_view": "hackathons",
+      "role": "XDC representation and finalist-evaluation involvement",
+      "verification": "correspondence-supported",
+      "public_sources": [
+        {
+          "label": "Event recap",
+          "url": "https://xdc.org/articles/xdc-weekly-aug-13"
+        }
+      ],
+      "evidence_note": "Personal involvement supported by historical professional correspondence; public recap establishes event context, not named judge appointment."
+    },
+    {
+      "id": "ethglobal-ny-2023",
+      "organizer": "ETHGlobal",
+      "event": "ETHGlobal New York",
+      "date": "2023-09-22/24",
+      "city": "New York",
+      "primary_view": "hackathons",
+      "role": "Confirmed XDC Foundation partner and media representative",
+      "verification": "appointment-confirmed",
+      "public_sources": [
+        {
+          "label": "Official event",
+          "url": "https://ethglobal.com/events/newyork2023"
+        },
+        {
+          "label": "Foundation bounty recap",
+          "url": "https://www.xdc.dev/lance/eth-new-york-hackathon-mc0"
+        }
+      ],
+      "evidence_note": "Organizer confirmation in correspondence; not a claim of judging or completed speaking."
+    },
+    {
+      "id": "ethdenver-2024",
+      "organizer": "ETHDenver",
+      "event": "ETHDenver",
+      "date": "2024-02/03",
+      "city": "Denver",
+      "primary_view": "speaking",
+      "role": "Technical speaker; appointed sponsor judge",
+      "verification": "recorded-and-appointment-confirmed",
+      "public_sources": [
+        {
+          "label": "Presentation catalog",
+          "url": "https://streameth.org/ethereum-denver/ethdenver-2024?tab=videos"
+        }
+      ],
+      "evidence_note": "Presentation listed in official recording catalog; sponsor-judge appointment confirmed by organizer correspondence. Exact direct recording not recovered.",
+      "topics": [
+        "The Future of Tokenization and the Demand for Cryptocurrency"
+      ]
+    },
+    {
+      "id": "consensus-2024",
+      "organizer": "CoinDesk",
+      "event": "Consensus",
+      "date": "2024-05/06",
+      "city": "Austin",
+      "primary_view": "appearances",
+      "role": "Conference interview and technical communication",
+      "verification": "recorded",
+      "public_sources": [
+        {
+          "label": "Trade finance interview",
+          "url": "https://www.youtube.com/watch?v=NajSHsjri34"
+        },
+        {
+          "label": "Related coverage",
+          "url": "https://genfinity.io/2024/06/14/recent-updates-celebrating-five-years-of-xdc-networks-impact/"
+        }
+      ],
+      "evidence_note": "Genfinity coverage is a linked view of the same conference record; related coverage not counted separately."
+    },
+    {
+      "id": "consensus-2026",
+      "organizer": "CoinDesk",
+      "event": "Consensus",
+      "date": "2026-05-05/07",
+      "city": "Miami",
+      "primary_view": "appearances",
+      "role": "Institutional side events and conference interview",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Interview",
+          "url": "https://www.youtube.com/watch?v=_LbwhQScHbk"
+        },
+        {
+          "label": "Industry recap",
+          "url": "https://genfinity.io/2026/06/04/xdc-network-may-2026-monthly-recap/"
+        }
+      ]
+    },
+    {
+      "id": "hedera-2025",
+      "organizer": "Hedera / Hashgraph Online",
+      "event": "OpenConvAI Demo Day",
+      "date": "2025-05-20/21",
+      "city": null,
+      "primary_view": "hackathons",
+      "role": "Expert judge and advisor; Character AI finalist overview and Q&A slot",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Official program",
+          "url": "https://hol.org/hederaai"
+        },
+        {
+          "label": "Independent coverage",
+          "url": "https://genfinity.io/2025/05/29/xdc-network-may-2025-recap/"
+        }
+      ],
+      "evidence_note": "Program lists the overview slot; coverage confirms judge/advisor service."
+    },
+    {
+      "id": "ray-2024-05",
+      "organizer": "Ray Fuentes",
+      "event": "Exploring XDC Blockchain",
+      "date": "2024-05",
+      "city": "Las Vegas",
+      "primary_view": "media",
+      "role": "Interview guest",
+      "verification": "recorded",
+      "public_sources": [
+        {
+          "label": "Interview",
+          "url": "https://www.youtube.com/watch?v=Qcya8o8zTAU"
+        }
+      ],
+      "evidence_note": "Date is publication date where exact event date is not established.",
+      "conference": "XRP Las Vegas"
+    },
+    {
+      "id": "ray-2024-09",
+      "organizer": "Ray Fuentes",
+      "event": "XDC & Blockchain’s Future",
+      "date": "2024-09-03",
+      "city": null,
+      "primary_view": "media",
+      "role": "Live Q&A panelist and interview guest",
+      "verification": "recorded",
+      "public_sources": [
+        {
+          "label": "Panel",
+          "url": "https://www.youtube.com/watch?v=ibt4xDTNu3k"
+        }
+      ],
+      "evidence_note": "Date is publication date where exact event date is not established."
+    },
+    {
+      "id": "ray-2025",
+      "organizer": "Ray Fuentes",
+      "event": "Tokenization, DeFi and On-Chain Finance",
+      "date": "2025-07-03",
+      "city": "Las Vegas",
+      "primary_view": "media",
+      "role": "Interview guest",
+      "verification": "recorded",
+      "public_sources": [
+        {
+          "label": "Interview",
+          "url": "https://www.youtube.com/watch?v=671fERB-T3c"
+        }
+      ],
+      "evidence_note": "Date is publication date where exact event date is not established.",
+      "conference": "XRP Las Vegas"
+    },
+    {
+      "id": "ray-2026",
+      "organizer": "Ray Fuentes",
+      "event": "AI, Tokenization, Regulation and Liquidity",
+      "date": "2026-06",
+      "city": "Miami",
+      "primary_view": "media",
+      "role": "Interview guest",
+      "verification": "recorded",
+      "public_sources": [
+        {
+          "label": "Interview",
+          "url": "https://www.youtube.com/watch?v=jQ8gHvvP0-o"
+        }
+      ],
+      "evidence_note": "Recorded at Consensus; June 5 publication. Separate from REDausen interview.",
+      "conference": "Consensus Miami 2026"
+    },
+    {
+      "id": "gen-fathom-2024",
+      "organizer": "Genfinity",
+      "event": "Fathom Protocol",
+      "date": "2024-05-30",
+      "city": null,
+      "primary_view": "media",
+      "role": "Panelist / interview guest",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Interview",
+          "url": "https://genfinity.io/2024/05/30/fathom-protocol-exploring-the-uncharted-territories-of-tokenized-assets-on-xdc/"
+        },
+        {
+          "label": "Foundation recap",
+          "url": "https://xdc.org/articles/xdc-weekly-may-19"
+        }
+      ]
+    },
+    {
+      "id": "gen-tenity-2024",
+      "organizer": "Genfinity",
+      "event": "Tenity Accelerator with managing partner Jonas Thürig",
+      "date": "2024-06-13",
+      "city": null,
+      "primary_view": "media",
+      "role": "Panelist / interview guest",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Interview",
+          "url": "https://genfinity.io/2024/06/13/opportunity-awaits-exploring-tenitys-xdc-accelerator-program/"
+        }
+      ]
+    },
+    {
+      "id": "gen-cross-2024",
+      "organizer": "Genfinity",
+      "event": "Cross-Industry Leadership Panel with HashPack CEO May Chan",
+      "date": "2024-09-24",
+      "city": null,
+      "primary_view": "media",
+      "role": "Panelist / interview guest",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Panel",
+          "url": "https://genfinity.io/2024/09/24/the-future-of-blockchain-transformative-developments-from-hashpack-kinetic-xdc-xspectar/"
+        }
+      ]
+    },
+    {
+      "id": "gen-xdc-2024",
+      "organizer": "Genfinity",
+      "event": "XDC Show: tokenization and adoption",
+      "date": "2024-11",
+      "city": null,
+      "primary_view": "media",
+      "role": "Panelist / interview guest",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Recap",
+          "url": "https://xdc.org/articles/xdc-weekly-nov-24"
+        }
+      ]
+    },
+    {
+      "id": "gen-jan-2025",
+      "organizer": "Genfinity",
+      "event": "XDC Show: adoption and tokenization",
+      "date": "2025-01",
+      "city": null,
+      "primary_view": "media",
+      "role": "Panelist / interview guest",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Recap",
+          "url": "https://xdc.org/articles/xdc-weekly-jan-19"
+        }
+      ],
+      "evidence_note": "January 2025 recap may overlap another episode; not included in distinct episode count."
+    },
+    {
+      "id": "gen-feb-2025-a",
+      "organizer": "Genfinity",
+      "event": "Tokenization and Real-World Adoption",
+      "date": "2025-02",
+      "city": null,
+      "primary_view": "media",
+      "role": "Panelist / interview guest",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Episode",
+          "url": "https://supportgg.podbean.com/e/xdc-show-tokenization-real-world-adoption-the-future-of-digital-assets/"
+        },
+        {
+          "label": "Spotify",
+          "url": "https://open.spotify.com/episode/7Fa7uwFewcr1Y59ARXb6vj"
+        }
+      ]
+    },
+    {
+      "id": "gen-feb-2025-b",
+      "organizer": "Genfinity",
+      "event": "Enterprise Adoption",
+      "date": "2025-02",
+      "city": null,
+      "primary_view": "media",
+      "role": "Panelist / interview guest",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Episode",
+          "url": "https://supportgg.podbean.com/e/xdc-show-the-crypto-storm-of-adoption-approaches/"
+        }
+      ]
+    },
+    {
+      "id": "gen-plug-2025",
+      "organizer": "Genfinity",
+      "event": "Plug and Play RWA Accelerator",
+      "date": "2025-03-20",
+      "city": null,
+      "primary_view": "media",
+      "role": "Panelist / interview guest",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Recap",
+          "url": "https://genfinity.io/2025/04/02/xdc-network-march-2025-update/"
+        }
+      ]
+    },
+    {
+      "id": "gen-cross-2026",
+      "organizer": "Genfinity",
+      "event": "Cross-Chain Builder Spotlight",
+      "date": "2026-09",
+      "city": null,
+      "primary_view": "media",
+      "role": "Panelist / interview guest",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Interview",
+          "url": "https://genfinity.io/2026/09/10/cross-chain-builder-spotlight-xdc-algorand-hedera-builders-interview/"
+        }
+      ]
+    },
+    {
+      "id": "xdc-future-ft-2025",
+      "organizer": "XDC Foundation / TateOnChain",
+      "event": "Future of financial technology",
+      "date": "2025-06/07",
+      "city": null,
+      "primary_view": "media",
+      "role": "Cross-ecosystem panelist with Anodos Finance, Bonzo Finance and Vestige Labs",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Foundation recap",
+          "url": "https://xdc.org/articles/xdc-weekly-jun-29"
+        }
+      ]
+    },
+    {
+      "id": "xdc-silos-2025",
+      "organizer": "Genfinity / TateOnChain",
+      "event": "Breaking Ecosystem Siloes",
+      "date": "2025-09",
+      "city": null,
+      "primary_view": "media",
+      "role": "Panelist with Book.io and Cask Capital",
+      "verification": "documented",
+      "public_sources": [
+        {
+          "label": "Foundation recap",
+          "url": "https://xdc.org/articles/xdc-weekly-sep-21"
+        }
+      ],
+      "evidence_note": "Foundation recap links to Genfinity event post."
+    },
+    {
+      "id": "xrplv-2023",
+      "organizer": "XRP Las Vegas",
+      "event": "XRP Las Vegas",
+      "date": "2023",
+      "city": "Las Vegas",
+      "primary_view": "speaking",
+      "role": "Invited speaker — XRPL liquidity and rippling",
+      "verification": "organizer-invitation-confirmed",
+      "public_sources": [
+        {
+          "label": "Conference site (event context only)",
+          "url": "https://www.xrplasvegas.com/"
+        }
+      ],
+      "evidence_note": "Organizer correspondence confirms accepted speaking invitation; completed presentation not independently established."
+    },
+    {
+      "id": "xrplv-2024-panel",
+      "organizer": "XRP Las Vegas",
+      "event": "A Multichain World & Interoperability",
+      "date": "2024-05-03",
+      "city": "Las Vegas",
+      "primary_view": "speaking",
+      "role": "Scheduled panelist; moderator Rachel Wolfson",
+      "verification": "organizer-scheduling-confirmed",
+      "public_sources": [
+        {
+          "label": "Conference site (event context only)",
+          "url": "https://www.xrplasvegas.com/"
+        }
+      ],
+      "evidence_note": "Organizer and moderator correspondence confirms panel scheduling; completion recording unresolved."
+    }
+  ],
+  "views": {
+    "speaking": [
+      "apex-2021",
+      "xdc-build-2022",
+      "xdc-workshop-2022",
+      "consensus-2023",
+      "onxdc-2023",
+      "ethdenver-2024",
+      "xrplv-2023",
+      "xrplv-2024-panel"
+    ],
+    "hackathons": [
+      "web3athon-2023",
+      "ethtoronto-2023",
+      "ethglobal-ny-2023",
+      "hedera-2025",
+      "ethdenver-2024"
+    ],
+    "media": [
+      "xdc-community-voices-2021",
+      "ray-2024-05",
+      "ray-2024-09",
+      "ray-2025",
+      "ray-2026",
+      "gen-fathom-2024",
+      "gen-tenity-2024",
+      "gen-cross-2024",
+      "gen-xdc-2024",
+      "gen-jan-2025",
+      "gen-feb-2025-a",
+      "gen-feb-2025-b",
+      "gen-plug-2025",
+      "gen-cross-2026",
+      "xdc-future-ft-2025",
+      "xdc-silos-2025",
+      "consensus-2023",
+      "consensus-2024",
+      "consensus-2026"
+    ],
+    "appearances": [
+      "consensus-2024",
+      "consensus-2026",
+      "ethglobal-ny-2023",
+      "ethtoronto-2023",
+      "ray-2024-05",
+      "ray-2025",
+      "ray-2026"
+    ]
+  }
+}

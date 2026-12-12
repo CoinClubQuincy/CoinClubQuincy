@@ -69,13 +69,13 @@ Design overview, not live-runtime certification. [ARC architecture and demo](htt
 - **Credentials:** [Three previously earned AWS Associate certifications](#professional-certifications).
 - **External contributions:** [Merged work at DefiLlama and Electric Capital](#open-source-contributions).
 - **Publications:** [Nasdaq, FinTech Magazine and TabbFORUM](#publications).
-- **Institutional engagements:** [CoinDesk Consensus, ETHDenver, Ripple APEX](#public-speaking) · [Hedera expert judging panel](#public-appearances).
+- **Institutional engagements:** [CoinDesk Consensus, ETHDenver, Ripple APEX](#public-speaking) · [Hedera and ETHDenver judging](#hackathons-and-judging).
 
 ## Personal statement
 
 I build systems that make complex institutions and computing environments easier to understand and operate. My background spans cloud engineering, private equity, distributed systems and developer relations. I believe technology should expand human capability, not replace human judgment. I design for legibility, explicit authority and verifiable outcomes.
 
-[Projects](#selected-public-works) · [Bureauify](#bureauify) · [Experience](#professional-experience) · [Recognition](#recognition) · [Speaking](#public-speaking) · [Podcasts](#podcasts-and-interviews) · [Appearances](#public-appearances) · [Publications](#publications) · [Contributions](#open-source-contributions) · [Certifications](#professional-certifications) · [Historical projects](#historical-engineering-portfolio)
+[Projects](#selected-public-works) · [Bureauify](#bureauify) · [Experience](#professional-experience) · [Recognition](#recognition) · [Speaking](#public-speaking) · [Hackathons](#hackathons-and-judging) · [Podcasts](#podcasts-and-interviews) · [Appearances](#public-appearances) · [Publications](#publications) · [Contributions](#open-source-contributions) · [Certifications](#professional-certifications) · [Historical projects](#historical-engineering-portfolio)
 
 ## Professional Experience
 
@@ -99,47 +99,36 @@ I build systems that make complex institutions and computing environments easier
 
 ## Public Speaking
 
-- **CoinDesk Consensus 2023** — XDC 2.0 with Princeton professor Pramod Viswanath; technical demonstrations. [Organizer-affiliated recap](https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023) · [Press release](https://finance.yahoo.com/news/xdc-network-makes-splash-consensus-140000099.html)
-- **ETHDenver 2024** — The Future of Tokenization and the Demand for Cryptocurrency. [Event catalog](https://streameth.org/ethereum-denver/ethdenver-2024?tab=videos) (direct recording unresolved)
-- **Ripple APEX 2021** — XRPL Developer Summit technical presentation. [Recording](https://www.youtube.com/watch?v=Y9QzqlZbxeA)
-- **CoinDesk Web3athon 2023** — Developer tooling, environments and integration workshop (May 9). [Recording](https://www.youtube.com/watch?v=vSsZn-2rkTc)
-- **onXDC Live 2023** — Diving into the Future: Unleashing dApps Potential. [Agenda](https://www.onxdc.io/events) · [Distributed event release](https://www.finanznachrichten.de/nachrichten-2023-08/59829420-blockchain-event-onxdc-live-debuts-in-austin-texas-on-august-25-26-015.htm) (scheduled)
-- **onXDC Live 2023** — Scaling Beyond Limits: Enterprise Solutions; Ray Fuentes and John McBee. [Agenda](https://www.onxdc.io/events) (scheduled)
-- **onXDC Live 2023** — My XDC Journey. [Agenda](https://www.onxdc.io/events) (scheduled)
+- **CoinDesk — Consensus 2023 (Austin):** XDC 2.0 presentation with Princeton professor Pramod Viswanath; technical demonstrations and automation at scale. [Event recap](https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023) · [Press release](https://finance.yahoo.com/news/xdc-network-makes-splash-consensus-140000099.html) · [Conference interview](https://xdc.org/articles/xdc-weekly-may-14) · [Conference engagement history](#public-appearances).
+- **ETHDenver (2024, Denver):** *The Future of Tokenization and the Demand for Cryptocurrency.* [Presentation catalog](https://streameth.org/ethereum-denver/ethdenver-2024?tab=videos) · [Sponsor judging](#hackathons-and-judging).
+- **Ripple APEX (2021, Las Vegas):** XRPL Developer Summit technical speaker. [Presentation](https://www.youtube.com/watch?v=Y9QzqlZbxeA).
+- **XRP Las Vegas (2023–2025):** 2023 — invited speaker on XRPL liquidity; 2024 — scheduled *A Multichain World & Interoperability* panel, moderated by journalist Rachel Wolfson (organizer correspondence; stage recordings unresolved). 2024–2025 — recorded conference interviews. [Conference site](https://www.xrplasvegas.com/) · [Interview record](#podcasts-and-interviews).
+- **onXDC Live (2023, Austin):** Three program-listed sessions on decentralized applications, enterprise infrastructure and developer ecosystems. [Agenda](https://www.onxdc.io/events) · [Event release](https://www.finanznachrichten.de/nachrichten-2023-08/59829420-blockchain-event-onxdc-live-debuts-in-austin-texas-on-august-25-26-015.htm) (scheduled sessions).
+- **XDC Foundation (2022):** Named developer discussion leader. [Announcement](https://www.xdc.dev/lance/build-it-on-xdc-twitter-space-4na0) (scheduled); functional NFT workshop [Announcement](https://www.xdc.dev/tpada13/developer-workshop-3-functional-nft-use-cases-5496) (postponed).
+
+## Hackathons and Judging
+
+- **Hedera OpenConvAI (2025):** Expert judge and advisor; Character AI finalist overview and Q&A slot. [Official program](https://hol.org/hederaai) · [Independent coverage](https://genfinity.io/2025/05/29/xdc-network-may-2025-recap/).
+- **ETHDenver (2024):** Appointed XDC sponsor judge (organizer-confirmed appointment). [Presentation and conference record](#public-speaking).
+- **ETH Toronto (2023, Toronto):** XDC representation and finalist-evaluation involvement (professional correspondence). [Event recap](https://xdc.org/articles/xdc-weekly-aug-13).
+- **CoinDesk Web3athon (2023):** Developer workshop instructor — environments, smart contracts and integration. [Workshop](https://www.youtube.com/watch?v=vSsZn-2rkTc).
+- **ETHGlobal New York (2023):** Confirmed XDC Foundation partner and media representative; not a judging claim. [Official event](https://ethglobal.com/events/newyork2023) · [Foundation bounty recap](https://www.xdc.dev/lance/eth-new-york-hackathon-mc0).
 
 ## Podcasts and Interviews
 
-- [2021 — Pramod Viswanath](https://www.youtube.com/watch?v=jVkm4N2c2N4) — interviewed the Princeton professor for XDC Foundation Community Voices.
-
-**Ray Fuentes — fintech media; former Linqto community manager.** [Conference affiliation](https://www.onxdc.io/events).
-
-- [May 2024 — Exploring XDC Blockchain](https://www.youtube.com/watch?v=Qcya8o8zTAU) — developer APIs and trade finance at XRP Las Vegas.
-- [September 2024 — XDC & Blockchain's Future](https://www.youtube.com/watch?v=ibt4xDTNu3k) — infrastructure and adoption.
-- [2025 — Tokenization, DeFi and On-Chain Finance](https://www.youtube.com/watch?v=671fERB-T3c) — lending and collateralization; recorded at XRP Las Vegas.
-- [2026 — AI, Tokenization, Regulation and Liquidity](https://www.youtube.com/watch?v=jQ8gHvvP0-o) — enterprise adoption and financial infrastructure.
-
-**Genfinity — industry media.**
-
-- [2026 — Cross-Chain Builder Spotlight](https://genfinity.io/2026/09/10/cross-chain-builder-spotlight-xdc-algorand-hedera-builders-interview/) — institutional accountability and adoption.
-- [2025 — Plug and Play RWA Accelerator](https://genfinity.io/2025/04/02/xdc-network-march-2025-update/) — enterprise adoption.
-- [February 2025 — Tokenization and Real-World Adoption](https://supportgg.podbean.com/e/xdc-show-tokenization-real-world-adoption-the-future-of-digital-assets/) — enterprise integration; [Spotify](https://open.spotify.com/episode/7Fa7uwFewcr1Y59ARXb6vj).
-- [February 2025 — XDC Show: Enterprise Adoption](https://supportgg.podbean.com/e/xdc-show-the-crypto-storm-of-adoption-approaches/) — separate 56-minute discussion of enterprise integrations and regulatory readiness.
-- [2025 — Breaking Ecosystem Siloes](https://xdc.org/articles/xdc-weekly-sep-21) — Book.io, Cask Capital and trade finance.
-- [2024 — Cross-Industry Leadership Panel](https://genfinity.io/2024/09/24/the-future-of-blockchain-transformative-developments-from-hashpack-kinetic-xdc-xspectar/) — HashPack CEO May Chan and industry representatives.
-- [2024 — Tenity Accelerator](https://genfinity.io/2024/06/13/opportunity-awaits-exploring-tenitys-xdc-accelerator-program/) — startup programs with managing partner Jonas Thürig.
-- [November 2024 — XDC Show](https://xdc.org/articles/xdc-weekly-nov-24) — tokenization and adoption (Foundation recap).
-- [2023 — Consensus interview](https://xdc.org/articles/xdc-weekly-may-14) — developer ecosystem (Foundation recap).
-- [2024 — Future of Trade Finance](https://www.youtube.com/watch?v=NajSHsjri34) — Consensus interview; [related XDC 2.0 coverage](https://genfinity.io/2024/06/14/recent-updates-celebrating-five-years-of-xdc-networks-impact/).
-- [2024 — Fathom Protocol](https://genfinity.io/2024/05/30/fathom-protocol-exploring-the-uncharted-territories-of-tokenized-assets-on-xdc/) — tokenization and private networks with cofounder Tyler Carter. [Foundation recap](https://xdc.org/articles/xdc-weekly-may-19).
-
-**Conference interviews**
-
-- [2026 — Consensus Miami](https://www.youtube.com/watch?v=_LbwhQScHbk) — REDausen / XDC Network interview.
+- **Genfinity (2024–2026):** Institutional adoption, financial infrastructure and developer ecosystems.
+  - 2026: [Cross-chain builder spotlight](https://genfinity.io/2026/09/10/cross-chain-builder-spotlight-xdc-algorand-hedera-builders-interview/).
+  - 2025: [Plug and Play accelerator](https://genfinity.io/2025/04/02/xdc-network-march-2025-update/) · [Real-world adoption](https://supportgg.podbean.com/e/xdc-show-tokenization-real-world-adoption-the-future-of-digital-assets/) ([Spotify](https://open.spotify.com/episode/7Fa7uwFewcr1Y59ARXb6vj)) · [Breaking Ecosystem Siloes: Book.io and Cask Capital](https://xdc.org/articles/xdc-weekly-sep-21) · [Enterprise adoption](https://supportgg.podbean.com/e/xdc-show-the-crypto-storm-of-adoption-approaches/) · [January XDC Show recap](https://xdc.org/articles/xdc-weekly-jan-19) (possible episode overlap).
+  - 2024: [Leadership panel with HashPack CEO May Chan](https://genfinity.io/2024/09/24/the-future-of-blockchain-transformative-developments-from-hashpack-kinetic-xdc-xspectar/) · [Tenity accelerator with managing partner Jonas Thürig](https://genfinity.io/2024/06/13/opportunity-awaits-exploring-tenitys-xdc-accelerator-program/) · [Fathom Protocol](https://genfinity.io/2024/05/30/fathom-protocol-exploring-the-uncharted-territories-of-tokenized-assets-on-xdc/) ([recap](https://xdc.org/articles/xdc-weekly-may-19)) · [November XDC Show](https://xdc.org/articles/xdc-weekly-nov-24) · [Consensus interview](#public-appearances).
+- **XDC Foundation (2021–2025):** [2021 — Interviewed Princeton professor Pramod Viswanath](https://www.youtube.com/watch?v=jVkm4N2c2N4) · [2025 — Future of financial technology, Anodos Finance, Bonzo Finance and Vestige Labs](https://xdc.org/articles/xdc-weekly-jun-29).
+- **Ray Fuentes (2024–2026), former Linqto community manager:** [May 2024 — XRP Las Vegas](https://www.youtube.com/watch?v=Qcya8o8zTAU) · [September 2024 — Live blockchain infrastructure Q&A panel](https://www.youtube.com/watch?v=ibt4xDTNu3k) · [2025 — On-chain finance](https://www.youtube.com/watch?v=671fERB-T3c) · [2026 — Consensus Miami: AI and regulation](https://www.youtube.com/watch?v=jQ8gHvvP0-o). [Conference affiliation](https://www.onxdc.io/events).
 
 ## Public Appearances
 
-- **Hedera OpenConvAI (May 2025)** — Expert judge and advisor. [Official panel](https://hol.org/hederaai) · [Coverage](https://genfinity.io/2025/05/29/xdc-network-may-2025-recap/).
-- **Consensus Miami (2026)** — Industry discussions and institutional side events. [Independent recap](https://genfinity.io/2026/06/04/xdc-network-may-2026-monthly-recap/).
+- **CoinDesk Consensus (Austin, Miami):** [2023 — presentation and demonstrations](#public-speaking) · [2024 — Austin trade finance interview](https://www.youtube.com/watch?v=NajSHsjri34) ([related coverage](https://genfinity.io/2024/06/14/recent-updates-celebrating-five-years-of-xdc-networks-impact/)) · [2026 — Miami interview](https://www.youtube.com/watch?v=_LbwhQScHbk) ([institutional side events](https://genfinity.io/2026/06/04/xdc-network-may-2026-monthly-recap/)) · [Ray Fuentes conference interview](#podcasts-and-interviews).
+- **ETHGlobal New York and ETH Toronto (2023):** Foundation representation and developer engagement; [event records above](#hackathons-and-judging).
+
+[Structured engagement registry](data/engagement-registry.json)
 
 ## Publications
 
