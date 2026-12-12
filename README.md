@@ -7,7 +7,7 @@ Phoenix, Arizona · Professional software development since 2018
 
 [Bureauify](https://bureauify.com) · [Bureauify Publication](https://medium.com/bureauify) · [Executive Résumé](https://github.com/CoinClubQuincy/CoinClubQuincy/blob/master/assets/R-Quincy-Jones-Executive-Resume.pdf)
 
-I build systems that make complex institutions and computing environments easier to understand and operate, with an emphasis on human augmentation, explicit authority and verifiable outcomes.
+Software architect and technology founder with experience across cloud infrastructure, private equity, financial systems, distributed computing, developer relations and applied AI. Published contributor to Nasdaq and FinTech Magazine, with three previously earned AWS Associate certifications and technical presentations at international conferences. Currently building Bureauify to make complex public institutions more accessible through information retrieval and human augmentation.
 
 ## Professional Experience
 
@@ -47,45 +47,37 @@ Developed employee-management software incorporating databases, cloud infrastruc
 
 Founded an experimental consumer hardware startup developing a smartphone-integrated wallet, raised $10,000 in initial funding, hired a small team and developed a working prototype. Completed an early-stage entrepreneurial cycle spanning product conceptualization, fundraising, hiring, hardware and software development, and subsequent fundraising efforts before discontinuing the venture after being unable to secure additional capital.
 
-## Career & credentials
+## Credentials & technical competencies
 
 <table>
 <tr>
-<td valign="top" colspan="2">
-<h3>Professional certifications</h3>
+<td valign="top" width="50%">
+<h3>Professional certifications &amp; education</h3>
 <ul>
 <li>AWS Certified Solutions Architect – Associate</li>
 <li>AWS Certified Developer – Associate</li>
 <li>AWS Certified SysOps Administrator – Associate</li>
+<li>Arizona State University — attended; no degree claimed.</li>
 </ul>
-<p>Previously earned; historical credentials, not represented as active. <a href="https://www.linkedin.com/in/quincy-jones-456b97160/">Credential record</a> · <a href="https://aws.amazon.com/verification">AWS verification</a>.</p>
+<p>Previously earned AWS credentials; not currently active. <a href="https://aws.amazon.com/verification">AWS verification</a> · <a href="https://www.linkedin.com/in/quincy-jones-456b97160/">Professional record</a>.</p>
 <h3>Merged upstream contributions</h3>
 <ul>
 <li><a href="https://github.com/DefiLlama/DefiLlama-Adapters/pull/1037">DefiLlama</a> — TVL integration (2021).</li>
-<li>Electric Capital — developer ecosystem data: <a href="https://github.com/electric-capital/open-dev-data/pull/505">#505</a> and <a href="https://github.com/electric-capital/open-dev-data/pull/572">#572</a> (2023).</li>
+<li>Electric Capital — ecosystem data: <a href="https://github.com/electric-capital/open-dev-data/pull/505">#505</a>, <a href="https://github.com/electric-capital/open-dev-data/pull/572">#572</a> (2023).</li>
 <li><a href="https://github.com/XinFinOrg/XDCPay/pull/1">XDCPay</a> — wallet update (2021).</li>
 </ul>
 </td>
-</tr>
-<tr>
-<td valign="top">
-<h3>Selected publications</h3>
+<td valign="top" width="50%">
+<h3>Technical &amp; professional competencies</h3>
 <ul>
-<li><strong>Nasdaq</strong> — <a href="https://www.nasdaq.com/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts">The Key to Bringing DeFi to the Masses May Lie in NFTs</a> (2022; guest contributor).</li>
-<li><strong>FinTech Magazine</strong> — <a href="https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-for-nfts-in-finance-and-trade">Real-World Use Cases for NFTs in Finance and Trade</a> (2022).</li>
-<li><strong>TabbFORUM</strong> — <a href="https://xdc.org/articles/why-you-shouldnt-be-afraid-of-digitization">Why You Shouldn't Be Afraid of Digitization</a> (2022; coauthored; XDC republication).</li>
-<li><strong>XDC Foundation</strong> — <a href="https://xdc.org/articles/the-powerful-relationship-between-blockchain-and-ai">The Powerful Relationship Between Blockchain and AI</a> (2023).</li>
-</ul>
-</td>
-<td valign="top">
-<h3>Selected speaking &amp; judging</h3>
-<ul>
-<li><strong>CoinDesk Consensus</strong> — <a href="https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023">XDC 2.0 presentation with Princeton professor Pramod Viswanath</a> (Austin, 2023).</li>
-<li><strong>ETHDenver</strong> — <a href="https://streameth.org/ethereum-denver/ethdenver-2024?tab=videos">The Future of Tokenization and the Demand for Cryptocurrency</a> (2024).</li>
-<li><strong>Ripple APEX</strong> — <a href="https://www.youtube.com/watch?v=jVkm4N2c2N4">XRPL Developer Summit speaker, confirmed by XDC Foundation</a> (2021).</li>
-<li><strong>Hedera OpenConvAI</strong> — <a href="https://hol.org/hederaai">Expert judge and advisor</a> (2025).</li>
-<li><strong>CoinDesk Web3athon</strong> — <a href="https://www.youtube.com/watch?v=vSsZn-2rkTc">Developer workshop instructor</a> (2023).</li>
-<li><strong>onXDC Live</strong> — <a href="https://www.onxdc.io/events">Three official program listings</a> (Austin, 2023).</li>
+<li><strong>Cloud:</strong> AWS, serverless, infrastructure as code, CI/CD.</li>
+<li><strong>Software:</strong> Python, TypeScript, JavaScript, React, APIs.</li>
+<li><strong>Data:</strong> OpenSearch, DynamoDB, ingestion, indexing, retrieval.</li>
+<li><strong>AI:</strong> agentic systems, retrieval, governed automation.</li>
+<li><strong>Distributed systems:</strong> EVM networks, SDKs, smart contracts.</li>
+<li><strong>Financial technology:</strong> lending, underwriting, tokenization.</li>
+<li><strong>Technical leadership:</strong> architecture, developer relations, education.</li>
+<li><strong>Entrepreneurship:</strong> fundraising, hiring, product development.</li>
 </ul>
 </td>
 </tr>
@@ -93,31 +85,84 @@ Founded an experimental consumer hardware startup developing a smartphone-integr
 
 ## Selected engineering projects
 
-Public engineering portfolio; project ownership and descriptions are not claims of third-party endorsement.
+Public product and source evidence; project metrics and tests are reported by their respective documentation, not independently reproduced here.
 
 <table>
 <tr>
 <td valign="top" width="50%">
-<h3>Current systems</h3>
+<h3><a href="https://bureauify.com">Bureauify</a> — live public product</h3>
 <ul>
-<li><strong><a href="https://bureauify.com">Bureauify</a></strong> — Government search and orientation. 100M+ records and 110+ supplementary data feeds (company-reported). <a href="https://bureauify.com/data">Data sources</a> · <a href="https://docs.bureauify.com">Documentation</a> · <a href="https://bureauify.com/changelog">Changelog</a>.</li>
-<li><strong><a href="https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server">ARC</a></strong> — Authorized AI automation, infrastructure operations and outcome verification. <a href="https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server#five-minute-demonstration">Synthetic demonstration</a>.</li>
-<li><strong><a href="https://github.com/CoinClubQuincy/Contract_Interface_Model_Language">Interface Model Language</a></strong> — Dynamic interfaces from structured definitions; architectural direction.</li>
+<li><strong>Problem &amp; solution:</strong> Fragmented government information; unified search and orientation for U.S. public records.</li>
+<li><strong>Architecture &amp; role:</strong> Founder and principal engineer; React/TypeScript, Python, AWS serverless, DynamoDB, OpenSearch and Cognito; official-source ingestion, indexing and retrieval.</li>
+<li><strong>Scale &amp; evidence:</strong> 100M+ records and 110+ data sources (company-reported); coverage and search quality require separate measurement. <a href="https://bureauify.com/data">Data sources</a> · <a href="https://bureauify.com/changelog">Changelog</a> · <a href="https://docs.bureauify.com">Documentation</a>.</li>
 </ul>
 </td>
 <td valign="top" width="50%">
-<h3>Cloud &amp; developer infrastructure</h3>
+<h3><a href="https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server">ARC</a> — public control-plane implementation</h3>
 <ul>
-<li><strong><a href="https://github.com/CoinClubQuincy/AWS-CloudFormation-Infrastructure-Library">AWS CloudFormation Infrastructure Library</a></strong> — Reusable infrastructure templates.</li>
-<li><strong><a href="https://github.com/CoinClubQuincy/CoinClub_Framework">CoinClub Framework</a></strong> — Python framework for multi-network applications.</li>
-<li><strong><a href="https://github.com/CoinClubQuincy/XRC-SHARES">XRC-SHARES</a></strong> — Proposed programmable ownership and dividend standard; <a href="https://github.com/XDC-Community/XIPs.github.io/pull/9">submitted XIP</a>, not an adopted standard claim.</li>
-<li><strong><a href="https://github.com/CoinClubQuincy/XDC_Python_SDK_V1">XDC Python SDK</a></strong> — Developer library; foundation fork, not adoption claim.</li>
+<li><strong>Problem &amp; solution:</strong> AI-assisted operations need durable context, explicit authority and verifiable outcomes.</li>
+<li><strong>Architecture &amp; role:</strong> Author and architect; persistent runtime, scoped plans, approvals, independent workers and verification receipts.</li>
+<li><strong>Evidence &amp; limits:</strong> Public command spine and <a href="https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server#five-minute-demonstration">synthetic demo</a>; host-dependent integrations, not independently certified production performance. <a href="https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server#system-architecture">Architecture</a>.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/CoinClubQuincy/AWS-CloudFormation-Infrastructure-Library">AWS Infrastructure Library</a> — reusable cloud templates</h3>
+<ul>
+<li><strong>Problem &amp; solution:</strong> Repeated AWS infrastructure setup; composable CloudFormation YAML templates and nested-stack blueprints.</li>
+<li><strong>Architecture &amp; role:</strong> Repository author and infrastructure designer; templates export outputs for composition across application stacks.</li>
+<li><strong>Scale &amp; evidence:</strong> 59 templates, 11 domains, five blueprints; documented static lint and security checks, not a full live deployment. <a href="https://github.com/CoinClubQuincy/AWS-CloudFormation-Infrastructure-Library/blob/master/docs/CATALOG.md">Catalog</a>.</li>
+</ul>
+</td>
+<td valign="top">
+<h3><a href="https://github.com/CoinClubQuincy/Contract_Interface_Model_Language">CIML / IML</a> — declarative interface research</h3>
+<ul>
+<li><strong>Problem &amp; solution:</strong> Interfaces for contracts and APIs without trusting arbitrary front-end code; declarative JSON documents.</li>
+<li><strong>Architecture &amp; role:</strong> Author and designer; ABI/OpenAPI inputs, shared model, validator, renderer and reviewed runtime actions.</li>
+<li><strong>Evidence &amp; limits:</strong> Source, <a href="https://github.com/CoinClubQuincy/Contract_Interface_Model_Language/blob/main/spec/model.md">specification</a> and documented playground; v2 unreleased and not independently audited.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/CoinClubQuincy/CoinClub_Framework">CoinClub Framework</a> — multichain Python tooling</h3>
+<ul>
+<li><strong>Problem &amp; solution:</strong> Separate network integrations; shared wallet, balance, transfer, payment and liquidity interfaces.</li>
+<li><strong>Architecture &amp; role:</strong> Author and developer; network adapters, common connection API, gateway and AWS modules.</li>
+<li><strong>Evidence &amp; limits:</strong> README reports XRP Ledger and Stellar testnet transactions, with other networks tested to varying degrees; no independent audit or mainnet adoption claim.</li>
+</ul>
+</td>
+<td valign="top">
+<h3><a href="https://github.com/CoinClubQuincy/XDC_Python_SDK_V1">XDC Python SDK</a> — early developer library</h3>
+<ul>
+<li><strong>Problem &amp; solution:</strong> Lightweight Python access to XDC JSON-RPC, with optional Tatum integration.</li>
+<li><strong>Architecture &amp; role:</strong> Author and SDK developer; Python modules for network, account, transaction and node methods.</li>
+<li><strong>Scale &amp; evidence:</strong> 44 documented mock-server tests; foundation fork is not adoption. Live transaction validation and legacy key-handling limitations remain. <a href="https://github.com/CoinClubQuincy/XDC_Python_SDK_V1#known-issues">Known issues</a>.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3><a href="https://github.com/CoinClubQuincy/XRC-SHARES">XRC-SHARES</a> — technical standards proposal</h3>
+<ul>
+<li><strong>Problem &amp; solution:</strong> Programmable revenue distribution; SHARE and SPLIT tokens for dividend allocation and subdivision.</li>
+<li><strong>Architecture &amp; role:</strong> Proposal and implementation author; ERC-1155-based tokens, cumulative accounting and redemption.</li>
+<li><strong>Evidence &amp; limits:</strong> <a href="https://github.com/XDC-Community/XIPs.github.io/pull/9">Submitted XIP</a> and source; not adopted, independently audited or validated on a live network.</li>
+</ul>
+</td>
+<td valign="top">
+<h3><a href="https://github.com/CoinClubQuincy/Lift-Locker">Lift Locker</a> — historical commercial application</h3>
+<ul>
+<li><strong>Problem &amp; solution:</strong> Employee-management workflows requiring cloud-backed data and location functionality.</li>
+<li><strong>Architecture &amp; role:</strong> Freelance full-stack developer; application logic, SQL, cloud hosting, mapping, deployment and handoff.</li>
+<li><strong>Evidence &amp; limits:</strong> Historical Login-Beta source snapshot; no verified current deployment, user count or contemporary security review.</li>
 </ul>
 </td>
 </tr>
 </table>
 
-**Engineering focus:** AWS, Python, TypeScript, React, search and data infrastructure, distributed systems, API design, authorization and developer experience.
+[All public repositories](https://github.com/CoinClubQuincy?tab=repositories)
 
 ## Institutional publications & technical writing
 
@@ -162,9 +207,9 @@ Public engineering portfolio; project ownership and descriptions are not claims 
 <h3>Presentations &amp; conference programs</h3>
 <ul>
 <li>2024 · ETHDenver — <a href="https://streameth.org/ethereum-denver/ethdenver-2024?tab=videos">The Future of Tokenization and the Demand for Cryptocurrency</a> (recorded).</li>
-<li>2023 · CoinDesk Consensus, Austin — <a href="https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023">XDC 2.0 presentation and hands-on coding demonstrations</a>.</li>
+<li>2023 · CoinDesk Consensus, Austin — <a href="https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023">XDC 2.0 presentation with Princeton professor Pramod Viswanath and hands-on coding demonstrations</a>.</li>
 <li>2023 · onXDC Live, Austin — <a href="https://www.onxdc.io/events">Official agenda</a>: dApp development; enterprise solutions; developer career and ecosystem journey. Three scheduled sessions; delivery not independently established.</li>
-<li>2021 · Ripple APEX, Las Vegas — <a href="https://www.youtube.com/watch?v=jVkm4N2c2N4">Institutional confirmation</a> · <a href="https://www.youtube.com/watch?v=Y9QzqlZbxeA">Presentation recording</a>.</li>
+<li>2021 · Ripple APEX, Las Vegas — <a href="https://www.youtube.com/watch?v=Y9QzqlZbxeA">Presentation recording</a>.</li>
 </ul>
 </td>
 <td valign="top" width="50%">
@@ -183,4 +228,10 @@ Public engineering portfolio; project ownership and descriptions are not claims 
 - 2025 · XDC Foundation — [Future of blockchain-powered finance](https://xdc.org/articles/xdc-weekly-jun-29), with Anodos Finance, Bonzo Finance and Vestige Labs.
 - 2025 · XDC Foundation — [Breaking ecosystem silos](https://xdc.org/articles/xdc-weekly-sep-21), with Book.io and Cask Capital.
 
-[Executive résumé](assets/R-Quincy-Jones-Executive-Resume.pdf) · [Public repositories](https://github.com/CoinClubQuincy?tab=repositories)
+## Professional inquiries
+
+Software architecture, AI adoption, cloud infrastructure, government intelligence, business process automation, technical advisory and speaking engagements.
+
+[Contact via LinkedIn](https://www.linkedin.com/in/quincy-jones-456b97160/) · [Bureauify](https://bureauify.com)
+
+*Professional record · December 2026. Historical credentials, scheduled engagements, submitted proposals and project maturity are distinguished from active credentials, completed appearances and production evidence.*
