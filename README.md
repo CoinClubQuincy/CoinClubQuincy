@@ -77,6 +77,10 @@ Public products, systems, specifications, and demonstrations. Each entry is inte
 <h3><a href="https://github.com/CoinClubQuincy/Netrunner">NetRunner</a></h3>
 <p>Voice-native, posture-aware AI interface designed around hands-free augmentation, local interaction, and device-native workflows.</p>
 
+<h3><a href="https://github.com/CoinClubQuincy/vibe-keyboard">Vibe Key</a></h3>
+<p>Custom iOS keyboard for private dictation, code-aware text cleanup, editing, cursor, terminal, and foldable-device controls.</p>
+<p><a href="https://github.com/CoinClubQuincy/vibe-keyboard#readme">README</a> · <a href="https://github.com/CoinClubQuincy/vibe-keyboard/actions">CI</a></p>
+
 </td>
 <td valign="top" width="50%">
 
