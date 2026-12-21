@@ -80,9 +80,9 @@ Public products, systems, specifications, and demonstrations. Each entry is inte
 </td>
 <td valign="top" width="50%">
 
-<h3><a href="https://github.com/CoinClubQuincy/Contract_Interface_Model_Language">CIML / IML</a></h3>
+<h3><a href="https://github.com/CoinClubQuincy/Interface-Model-Language">CIML / IML</a></h3>
 <p>Declarative interface research connecting ABI/OpenAPI inputs, shared models, validation, rendering, and reviewed runtime actions.</p>
-<p><a href="https://github.com/CoinClubQuincy/Contract_Interface_Model_Language/blob/main/spec/model.md">Specification</a> · <a href="https://github.com/CoinClubQuincy/Contract_Interface_Model_Language#see-it-work">Playground</a></p>
+<p><a href="https://github.com/CoinClubQuincy/Interface-Model-Language/blob/main/spec/model.md">Specification</a> · <a href="https://github.com/CoinClubQuincy/Interface-Model-Language#see-it-work">Playground</a></p>
 
 <h3><a href="https://github.com/CoinClubQuincy/AWS-CloudFormation-Infrastructure-Library">AWS Infrastructure Library</a></h3>
 <p>Reusable CloudFormation templates and nested-stack blueprints for composable AWS infrastructure.</p>
