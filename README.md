@@ -29,38 +29,61 @@ Worked across private equity, lending, underwriting, AWS migration, serverless a
 **2018–2020**  
 Built and handed off the [Lift Locker](https://github.com/CoinClubQuincy/Lift-Locker/tree/master/Login-Beta) employee-management application and founded WallApp, an experimental smartphone-integrated wallet startup that produced a working prototype. Private employment and founding history is documented in the [executive résumé](https://github.com/CoinClubQuincy/CoinClubQuincy/blob/master/assets/R-Quincy-Jones-Executive-Resume.pdf).
 
-## Institutional Record
+## Publications & Technical Writing
 
-<table>
-<tr>
-<td valign="top" width="50%">
+These publications show how I translate engineering work into accessible explanations of decentralized systems, digital assets, applied AI, and institutional technology.
 
-<h3>Publications & technical writing</h3>
+### External publications
 
-<p>These writings translate my engineering work into practical explanations of decentralized systems, digital assets, applied AI, and institutional technology.</p>
+- **[Nasdaq — The Key to Bringing DeFi to the Masses May Lie in NFTs](https://www.nasdaq.com/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts)** — Explores how NFTs can make decentralized finance more understandable and usable for broader audiences.
+- **[FinTech Magazine — Real-World Use Cases for NFTs in Finance and Trade](https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-for-nfts-in-finance-and-trade)** — Connects tokenized assets to practical financial and trade workflows.
+- **[TabbFORUM — Why You Shouldn’t Be Afraid of Digitization](https://xdc.org/articles/why-you-shouldnt-be-afraid-of-digitization)** — Frames digitization as an institutional transformation rather than a purely technical change.
 
-<p><strong>External:</strong> <a href="https://www.nasdaq.com/articles/the-key-to-bringing-defi-to-the-masses-may-lie-in-nfts">Nasdaq</a> · <a href="https://fintechmagazine.com/digital-payments/opinion-real-world-use-cases-for-nfts-in-finance-and-trade">FinTech Magazine</a> · <a href="https://xdc.org/articles/why-you-shouldnt-be-afraid-of-digitization">TabbFORUM</a></p>
+### Institutional and technical writing
 
-<p><strong>Institutional:</strong> <a href="https://xdc.org/articles/automating-agreements-with-xdc">Automating Agreements</a> · <a href="https://xdc.org/articles/the-powerful-relationship-between-blockchain-and-ai">Blockchain and AI</a> · <a href="https://xdc.org/articles/web3-and-the-modern-economy-covered-by-quincy-jones">Web3 and the Modern Economy</a></p>
+- **[Automating Agreements with the XDC Network](https://xdc.org/articles/automating-agreements-with-xdc)** — Explains how smart contracts can reduce friction in recurring agreements.
+- **[The Coupled Relationship Between Blockchain and AI](https://xdc.org/articles/the-powerful-relationship-between-blockchain-and-ai)** — Examines how blockchain and AI can work together in large-scale data environments.
+- **[Web3 and the Modern Economy](https://xdc.org/articles/web3-and-the-modern-economy-covered-by-quincy-jones)** — Connects Web3 infrastructure to broader economic and institutional adoption.
+- **[Managing Multisig Wallets with NFT Keys](https://xdc.org/articles/managing-multisig-wallets-with-nft-keys)** — Presents a practical security model for shared wallet control.
+- **[Delegated Authorities](https://medium.com/xdc-foundation-communications/delegated-authorities-notarizing-identities-on-the-xdc-network-builditonxdc-bc02feaeaceb)** — Describes reusable identity approval and delegated authorization on-chain.
+- **[XRC-AirDrop](https://xdc.org/articles/airdrop-tokens-on-the-xdc-network-with-the-xrc-airdrop)** — Documents a token distribution pattern and its developer implementation.
+- **[Login Contracts and NFT Credential Tokens](https://xdc.org/articles/login-contracts-and-nft-credential-tokens-builditonxdc)** — Explores credential-based access patterns for decentralized applications.
+- **[Storing and Accessing Private Data with an NFT](https://xdc.org/articles/storing--accessing-private-data-on-the-blockchain-with-an-nft)** — Shows how NFTs can coordinate access to off-chain private information.
 
-<p><strong>Technical:</strong> <a href="https://xdc.org/articles/managing-multisig-wallets-with-nft-keys">MultiSig Wallets</a> · <a href="https://medium.com/xdc-foundation-communications/delegated-authorities-notarizing-identities-on-the-xdc-network-builditonxdc-bc02feaeaceb">Delegated Authorities</a> · <a href="https://xdc.org/articles/airdrop-tokens-on-the-xdc-network-with-the-xrc-airdrop">XRC-AirDrop</a> · <a href="https://xdc.org/articles/login-contracts-and-nft-credential-tokens-builditonxdc">Login Contracts</a> · <a href="https://xdc.org/articles/storing--accessing-private-data-on-the-blockchain-with-an-nft">Private Data</a></p>
+## Conferences, Hackathons & Judging
 
-</td>
-<td valign="top" width="50%">
+This record covers public technical explanation, builder evaluation, developer education, and institutional ecosystem work—not merely attendance.
 
-<h3>Conferences, judging & engagement</h3>
+### Speaking and public technical sessions
 
-<p>This record shows participation beyond implementation: explaining technical systems publicly, evaluating builders, and contributing to accelerator and institutional conversations.</p>
+- **[ETHDenver 2024](https://streameth.org/ethereum-denver/ethdenver-2024?tab=videos&v=yt-VAfBnDCWPtc)** — Discussed tokenization and the future of digital assets with a developer and ecosystem audience.
+- **[CoinDesk Consensus 2023](https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023)** — Presented XDC 2.0, subnets, automation, and real-world asset use cases as part of the XDC Foundation’s Consensus presence.
+- **[onXDC Live](https://www.onxdc.io/events)** — Participated in public developer and ecosystem programming around XDC applications.
+- **[Ripple APEX Developer Summit](https://www.youtube.com/watch?v=Y9QzqlZbxeA)** — Presented technical perspectives on blockchain development and tokenization.
 
-<p><strong>Speaking:</strong> <a href="https://streameth.org/ethereum-denver/ethdenver-2024?tab=videos&amp;v=yt-VAfBnDCWPtc">ETHDenver</a> · <a href="https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023">CoinDesk Consensus</a> · <a href="https://www.onxdc.io/events">onXDC Live</a> · <a href="https://www.youtube.com/watch?v=Y9QzqlZbxeA">Ripple APEX</a></p>
+### Hackathons, judging and developer education
 
-<p><strong>Judging & education:</strong> <a href="https://hol.org/hederaai">Hedera OpenConvAI</a> · <a href="https://www.youtube.com/watch?v=vSsZn-2rkTc">CoinDesk Web3athon</a> · <a href="https://www.youtube.com/watch?v=jVkm4N2c2N4">XDC Community Voices</a></p>
+- **[CoinDesk Web3athon](https://www.youtube.com/watch?v=vSsZn-2rkTc)** — Participated in hackathon judging and builder evaluation connected to the XDC ecosystem.
+- **[Hedera OpenConvAI](https://hol.org/hederaai)** — Served as an advisor and judge at the AI-and-blockchain demo event, as documented in [Genfinity’s ecosystem recap](https://genfinity.io/2025/05/29/xdc-network-may-2025-recap/).
+- **[XDC Community Voices](https://www.youtube.com/watch?v=jVkm4N2c2N4)** — Contributed developer-facing education and ecosystem discussion for the XDC community.
 
-<p><strong>Accelerators & institutional discussions:</strong> <a href="https://genfinity.io/2024/06/13/opportunity-awaits-exploring-tenitys-xdc-accelerator-program/">Tenity XDC Accelerator</a> · <a href="https://genfinity.io/2025/04/02/xdc-network-march-2025-update/">Plug and Play RWA</a> · <a href="https://xdc.org/articles/xdc-weekly-jun-29">Blockchain-powered finance</a> · <a href="https://xdc.org/articles/xdc-weekly-sep-21">Breaking ecosystem silos</a></p>
+### Accelerators and institutional engagement
 
-</td>
-</tr>
-</table>
+- **[Tenity XDC Accelerator](https://genfinity.io/2024/06/13/opportunity-awaits-exploring-tenitys-xdc-accelerator-program/)** — Contributed to the public conversation around startup acceleration and institutional blockchain adoption.
+- **[Plug and Play RWA Accelerator discussion](https://genfinity.io/2025/04/02/xdc-network-march-2025-update/)** — Discussed middleware, product-grade UX, and the infrastructure institutions need to adopt tokenized assets.
+- **[Future of Financial Technology session](https://xdc.org/articles/xdc-weekly-jun-29)** — Joined participants from XDC, Algorand, XRP, and Hedera ecosystems to discuss blockchain-powered finance.
+- **[XDC ecosystem and institutional discussions](https://xdc.org/articles/xdc-weekly-sep-21)** — Participated in cross-ecosystem conversations about finance, adoption, and reducing silos between builders.
+
+## Podcasts & Media
+
+This section separates long-form media appearances from conferences and articles. It prioritizes official foundation coverage, established ecosystem media, and documented interview or panel formats.
+
+- **[Genfinity XDC Show — Tokenization, Real-World Adoption & the Future of Digital Assets](https://open.spotify.com/episode/7Fa7uwFewcr1Y59ARXb6vj)** — Joined an XDC Foundation panel with Matthew and Lance Lilly to discuss tokenization, enterprise adoption, and digital-asset infrastructure.
+- **[Genfinity Podcast — London Is Ready: XDC Ecosystem Exploration](https://music.amazon.com/podcasts/c6b838df-e093-4280-9038-94b88c742a90/episodes/8714d765-b0e2-4e1f-9f09-bceb4b994cba/genfinity-podcast-london-is-ready-xdc-ecosystem-exploration)** — Took part in a long-form conversation about XDC, blockchain development, and the future of digital finance.
+- **[Genfinity — Real-World Adoption Accelerates](https://genfinity.io/2025/04/02/xdc-network-march-2025-update/)** — Discussed the Plug and Play RWA Accelerator, institutional adoption, middleware, and the product requirements for usable tokenization.
+- **[Ray Fuentes Live Q&A — Quincy Jones on XDC and Blockchain’s Future](https://www.youtube.com/watch?v=ibt4xDTNu3k)** — Participated in an extended interview on tokenization, finance, AI, privacy, security, and blockchain adoption.
+- **[XDC MENA / Future of FT session](https://xdc.org/articles/xdc-weekly-jun-29)** — Joined a cross-ecosystem discussion with participants from Anodos Finance, Bonzo Finance, and Vestige Labs on the future of blockchain-powered finance.
+- **[YourBroQuincy media archive](https://www.youtube.com/@YourBroQuincy)** — Maintains a public archive of technical discussions, live sessions, hackathon coverage, and developer education.
 
 ## Selected Engineering Portfolio
 
