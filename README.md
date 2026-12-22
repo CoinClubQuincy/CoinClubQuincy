@@ -22,12 +22,12 @@ Built cloud infrastructure, SDKs, smart contracts, and technical standards while
 ### AZ Crown Investments — Cloud Development & Financial Systems
 
 **2019–2021 · Private Equity & Financial Technology**  
-Worked across private equity, lending, underwriting, AWS migration, serverless applications, and financial process automation. [Professional record](https://www.linkedin.com/in/quincy-jones-456b97160/)
+Worked across private equity, lending, underwriting, AWS migration, serverless applications, and financial process automation. [Executive résumé](https://github.com/CoinClubQuincy/CoinClubQuincy/blob/master/assets/R-Quincy-Jones-Executive-Resume.pdf) · [Professional record](https://www.linkedin.com/in/quincy-jones-456b97160/)
 
 ### Early Career — Freelance Development & Startup Founding
 
 **2018–2020**  
-Built and handed off the [Lift Locker](https://github.com/CoinClubQuincy/Lift-Locker/tree/master/Login-Beta) employee-management application and founded WallApp, an experimental smartphone-integrated wallet startup that raised initial funding and produced a working prototype.
+Built and handed off the [Lift Locker](https://github.com/CoinClubQuincy/Lift-Locker/tree/master/Login-Beta) employee-management application and founded WallApp, an experimental smartphone-integrated wallet startup that produced a working prototype. Private employment and founding history is documented in the [executive résumé](https://github.com/CoinClubQuincy/CoinClubQuincy/blob/master/assets/R-Quincy-Jones-Executive-Resume.pdf).
 
 ## Institutional Record
 
@@ -149,4 +149,4 @@ Public products, systems, specifications, and demonstrations. Each entry is inte
 
 [Contact via LinkedIn](https://www.linkedin.com/in/quincy-jones-456b97160/) · [Bureauify](https://bureauify.com)
 
-*Professional record · December 2026. Public evidence is linked beside each entry; self-reported history, historical credentials, and documented institutional outcomes are distinguished where relevant.*
+*Professional record · December 2026. Public evidence is linked beside each entry; private employment and founding history is documented in the executive résumé.*
