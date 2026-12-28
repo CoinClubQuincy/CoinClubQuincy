@@ -7,6 +7,13 @@ Phoenix, Arizona · Building software systems, developer ecosystems, and public-
 
 [Bureauify](https://bureauify.com) · [Bureauify Publication](https://medium.com/bureauify) · [Executive Résumé](https://github.com/CoinClubQuincy/CoinClubQuincy/blob/master/assets/R-Quincy-Jones-Executive-Resume.pdf)
 
+## Civic Technology & Public Service
+
+### [U.S. Digital Response (USDR)](https://www.usdigitalresponse.org/) — Volunteer Network Member
+
+**November 2026–Present · Civic Technology & Public Service**  
+Joined USDR’s volunteer network to contribute software engineering, cloud infrastructure, and applied AI expertise to public-sector projects. Currently awaiting first project placement.
+
 ## Professional Experience
 
 ### [Bureauify](https://bureauify.com) — Founder & Principal Engineer
