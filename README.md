@@ -83,17 +83,10 @@ This record covers public technical explanation, builder evaluation, developer e
 
 ## Podcasts & Media
 
-Selected public interviews, recorded conversations, and panel appearances, grouped by host or publication. These links document technical communication across finance, emerging technology, institutional adoption, and infrastructure.
+Selected professional interviews and appearances at established industry events and media outlets.
 
-- **Zach Rector — The Greatest Transfer of Wealth** — [December 2026 interview](https://www.youtube.com/watch?v=ZC1HBfMysjw) · [Podcast episode](https://music.amazon.com/es-us/podcasts/306d8645-6e99-432d-849a-b67948e52b4e/episodes/9cb35145-1936-4c6e-be79-18dfcb8f7a9e/the-greatest-transfer-of-wealth-with-zach-rector-why-stablecoins-won%27t-kill-xrp-quincy-jones-xdc-foundation). Returned to discuss payment infrastructure, regulatory clarity, institutional adoption, and the convergence of AI and tokenization.
 - **Ray Fuentes — Conference interviews and live Q&A** — [Consensus 2026](https://www.youtube.com/watch?v=jQ8gHvvP0-o) · [XRP Las Vegas 2025](https://www.youtube.com/watch?v=671fERB-T3c) · [Long-form Q&A](https://www.youtube.com/watch?v=ibt4xDTNu3k). Discussed financial infrastructure, applied AI, tokenization, regulation, and developer adoption.
-- **Crypto Eri — Digital economy interview (2021)** — [Full conversation](https://www.youtube.com/watch?v=aHJ7tjQg8jw). Explained cross-chain interoperability, ISO 20022, smart contracts, and digital payment systems; the episode has surpassed 100,000 views.
-- **Jake Claver — Crypto, Finance & Wealth Management (2024)** — [Full interview](https://www.youtube.com/watch?v=Kn2cocKFekQ) · [Blockchain utility Q&A](https://www.linkedin.com/posts/jacobclaver_xdc-xlm-xrp-activity-7160340787765858304-N-6y). Discussed document verification, identity, tokenization, and technology's role in financial services.
 - **Genfinity — Recurring interviews and XDC Show appearances** — [Consensus 2024](https://genfinity.io/2024/06/14/recent-updates-celebrating-five-years-of-xdc-networks-impact/) · [Tokenization and institutional adoption](https://open.spotify.com/episode/7Fa7uwFewcr1Y59ARXb6vj) · [London Is Ready](https://music.amazon.com/podcasts/c6b838df-e093-4280-9038-94b88c742a90/episodes/8714d765-b0e2-4e1f-9f09-bceb4b994cba/genfinity-podcast-london-is-ready-xdc-ecosystem-exploration) · [Plug and Play accelerator](https://genfinity.io/2025/04/02/xdc-network-march-2025-update/) · [2026 cross-chain builder spotlight](https://genfinity.io/2026/09/10/cross-chain-builder-spotlight-xdc-algorand-hedera-builders-interview/). Covers enterprise adoption, product-grade infrastructure, institutional accountability, and developer ecosystems.
-- **On The Chain — Blockchain & Digital Assets Q&A (2021)** — [Podcast episode](https://pod.co/on-the-chain/ripple-xrp-quincy-jones-q-a-talking-blockchain-digital-assets-xrp-xlm-xdc-flr-algo). Discussed distributed financial systems and interoperability across multiple blockchain networks.
-- **TateOnChain — Future of Financial Technology** — [XDC Foundation coverage](https://xdc.org/articles/xdc-weekly-jun-29). Cross-ecosystem public discussion with Anodos Finance, Bonzo Finance, and Vestige Labs.
-
-[YourBroQuincy — public technical media archive](https://www.youtube.com/@YourBroQuincy)
 
 ## Selected Engineering Portfolio
 
