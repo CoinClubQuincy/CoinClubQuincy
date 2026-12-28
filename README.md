@@ -36,6 +36,24 @@ Worked across private equity, lending, underwriting, AWS migration, serverless a
 **2018–2020**  
 Built and handed off the [Lift Locker](https://github.com/CoinClubQuincy/Lift-Locker/tree/master/Login-Beta) employee-management application and founded WallApp, an experimental smartphone-integrated wallet startup that produced a working prototype. Private employment and founding history is documented in the [executive résumé](https://github.com/CoinClubQuincy/CoinClubQuincy/blob/master/assets/R-Quincy-Jones-Executive-Resume.pdf).
 
+## Professional Certifications
+
+These credentials document a long-running foundation in AWS architecture, development, and operations.
+
+- AWS Certified Solutions Architect – Associate — `732WH5TK3BR1QVKJ`
+- AWS Certified Developer – Associate — `ZN1GF04KMMV4QGWH`
+- AWS Certified SysOps Administrator – Associate — `MVQ2S9B2P2411MSB`
+
+Previously earned credentials; not currently active. [AWS verification](https://aws.amazon.com/verification) · [Professional record](https://www.linkedin.com/in/quincy-jones-456b97160/)
+
+## Open Source Contributions
+
+Contributions reviewed and accepted in established open-source ecosystems.
+
+- **[DefiLlama](https://github.com/DefiLlama/DefiLlama-Adapters/pull/1037)** — TVL integration.
+- **Electric Capital** — ecosystem data: [#505](https://github.com/electric-capital/open-dev-data/pull/505) · [#572](https://github.com/electric-capital/open-dev-data/pull/572).
+- **[XDCPay](https://github.com/XinFinOrg/XDCPay/pull/1)** — wallet update.
+
 ## Publications & Technical Writing
 
 These publications show how I translate engineering work into accessible explanations of decentralized systems, digital assets, applied AI, and institutional technology.
@@ -135,41 +153,6 @@ Public products, systems, specifications, and demonstrations. Each entry is inte
 </table>
 
 [All public repositories](https://github.com/CoinClubQuincy?tab=repositories)
-
-## Certifications & Merged Contributions
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-<h3>Professional certifications</h3>
-
-<p>These credentials document a long-running foundation in AWS architecture, development, and operations; their historical status is stated explicitly below.</p>
-
-<ul>
-<li>AWS Certified Solutions Architect – Associate — <code>732WH5TK3BR1QVKJ</code></li>
-<li>AWS Certified Developer – Associate — <code>ZN1GF04KMMV4QGWH</code></li>
-<li>AWS Certified SysOps Administrator – Associate — <code>MVQ2S9B2P2411MSB</code></li>
-</ul>
-
-<p>Previously earned credentials; not currently active. <a href="https://aws.amazon.com/verification">AWS verification</a> · <a href="https://www.linkedin.com/in/quincy-jones-456b97160/">Professional record</a></p>
-
-</td>
-<td valign="top" width="50%">
-
-<h3>Merged upstream contributions</h3>
-
-<p>These merged changes provide independent evidence that my work has been reviewed and accepted in established open-source ecosystems.</p>
-
-<ul>
-<li><a href="https://github.com/DefiLlama/DefiLlama-Adapters/pull/1037">DefiLlama</a> — TVL integration.</li>
-<li>Electric Capital — ecosystem data: <a href="https://github.com/electric-capital/open-dev-data/pull/505">#505</a> · <a href="https://github.com/electric-capital/open-dev-data/pull/572">#572</a>.</li>
-<li><a href="https://github.com/XinFinOrg/XDCPay/pull/1">XDCPay</a> — wallet update.</li>
-</ul>
-
-</td>
-</tr>
-</table>
 
 ## Professional Inquiries
 
