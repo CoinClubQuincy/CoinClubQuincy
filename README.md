@@ -19,7 +19,7 @@ Member of USDR’s civic technology volunteer network, focused on public-sector 
 ### [Bureauify](https://bureauify.com) — Founder & Principal Engineer
 
 **2026–Present · Government Intelligence & Applied AI**  
-Founded and engineered a public government intelligence platform for official-source retrieval, search, and user orientation. [Live](https://bureauify.com) · [Data](https://bureauify.com/data) · [Changelog](https://bureauify.com/changelog) · [Docs](https://docs.bureauify.com) · [Publication](https://medium.com/bureauify)
+Founded Bureauify to make American bureaucracy navigable, from question to completion. The platform brings authoritative government information, qualification, guidance, and actionable workflows together across grants, contracts, legislation, and civic services. [Live](https://bureauify.com) · [Data](https://bureauify.com/data) · [Changelog](https://bureauify.com/changelog) · [Docs](https://docs.bureauify.com) · [Publication](https://medium.com/bureauify)
 
 ### [XDC Foundation](https://xdc.org/articles/vantage-point-growing-developer) — Software Engineering & Developer Relations
 
@@ -97,7 +97,7 @@ Public products, systems, specifications, and demonstrations. Each entry is inte
 <td valign="top" width="50%">
 
 <h3><a href="https://bureauify.com">Bureauify</a></h3>
-<p>Government intelligence platform combining official-source ingestion, indexing, retrieval, and applied AI.</p>
+<p><strong>The information is public. The path is hidden.</strong> Bureauify is a government intelligence platform designed to take residents, businesses, nonprofits, and public agencies from a plain-language question to completion. It connects source-backed search, qualification, guides, and intelligence-driven workflows across grants, contracts, legislation, and civic services; its vision extends that path into the tools people already use through MCP and automation.</p>
 <p><a href="https://bureauify.com/data">Data</a> · <a href="https://docs.bureauify.com">Docs</a> · <a href="https://bureauify.com/changelog">Changelog</a></p>
 
 <h3><a href="https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server">ARC</a></h3>
@@ -115,7 +115,7 @@ Public products, systems, specifications, and demonstrations. Each entry is inte
 <td valign="top" width="50%">
 
 <h3><a href="https://github.com/CoinClubQuincy/Interface-Model-Language">Interface Model Language</a></h3>
-<p>Declarative interface research connecting ABI/OpenAPI inputs, shared models, validation, rendering, and reviewed runtime actions.</p>
+<p>Interface Model Language turns structured API specifications and contract ABIs into machine-readable interface documents. A compatible renderer dynamically generates screens, forms, inputs, and action controls from those definitions instead of requiring a custom front end for every API; the runtime validates operations against their source specification and presents state-changing actions for review before execution.</p>
 <p><a href="https://github.com/CoinClubQuincy/Interface-Model-Language/blob/main/spec/model.md">Specification</a> · <a href="https://github.com/CoinClubQuincy/Interface-Model-Language#see-it-work">Playground</a></p>
 
 <h3><a href="https://github.com/CoinClubQuincy/AWS-CloudFormation-Infrastructure-Library">AWS Infrastructure Library</a></h3>
