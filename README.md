@@ -77,34 +77,40 @@ These publications show how I translate engineering work into accessible explana
 
 ## Conferences, Hackathons & Judging
 
-This record covers public technical explanation, builder evaluation, developer education, and institutional ecosystem work—not merely attendance.
+Selected speaking engagements, technical presentations, judging assignments, and institutional programs since 2021.
 
-### Speaking and public technical sessions
+### Government and institutional presentations
 
-- **[ETHDenver 2024](https://streameth.org/ethereum-denver/ethdenver-2024?tab=videos&v=yt-VAfBnDCWPtc)** — Discussed tokenization and the future of digital assets with a developer and ecosystem audience.
-- **[CoinDesk Consensus 2023](https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023)** — Presented XDC 2.0, subnets, automation, and real-world asset use cases as part of the XDC Foundation’s Consensus presence.
-- **[onXDC Live](https://www.onxdc.io/events)** — Participated in public developer and ecosystem programming around XDC applications.
-- **[Ripple APEX Developer Summit](https://www.youtube.com/watch?v=Y9QzqlZbxeA)** — Presented technical perspectives on blockchain development and tokenization.
+- **[Maricopa County Innovators Guild](https://www.hsd.maricopa.gov/6021/Innovators-Guild) — invited GovTech presentation, December 16, 2026.** Presented Bureauify's government-information search and question-to-completion approach to the county-hosted government technology community. The link describes the program; the session itself was not public.
+
+### Conference stages and technical talks
+
+- **ETHDenver 2024 — [BUIDLWeek technical talk](https://xdc.org/articles/xdc-weekly-feb-25)** · [Event recording](https://streameth.org/ethereum-denver/ethdenver-2024?tab=videos&v=yt-VAfBnDCWPtc). Spoke on tokenization and its implications for demand and adoption.
+- **[onXDC Live Blockchain Innovation Conference, Austin, August 25–26, 2023](https://www.onxdc.io/events)** — Named speaker for three program sessions: decentralized application development; an enterprise infrastructure panel with Ray Fuentes and John McBee; and a discussion of network development and the industry's direction.
+- **[CoinDesk Consensus 2023, Austin](https://xdc.org/articles/xdc-network-makes-a-splash-at-consensus-2023)** — Co-presented the XDC 2.0 protocol update with Professor Pramod Viswanath of Princeton University and demonstrated developer tools, automation at scale, and applied use cases.
+- **[Ripple APEX XRPL Developer Summit, September 29, 2021](https://www.youtube.com/watch?v=Y9QzqlZbxeA)** — Presented a technical lecture on digital assets and ownership rights, also acknowledged in the [XDC Foundation's 2021 interview program](https://www.youtube.com/watch?v=jVkm4N2c2N4).
 
 ### Hackathons, judging and developer education
 
-- **[CoinDesk Web3athon](https://www.youtube.com/watch?v=vSsZn-2rkTc)** — Participated in hackathon judging and builder evaluation connected to the XDC ecosystem.
-- **[Hedera OpenConvAI](https://hol.org/hederaai)** — Served as an advisor and judge at the AI-and-blockchain demo event, as documented in [Genfinity’s ecosystem recap](https://genfinity.io/2025/05/29/xdc-network-may-2025-recap/).
-- **[XDC Community Voices](https://www.youtube.com/watch?v=jVkm4N2c2N4)** — Contributed developer-facing education and ecosystem discussion for the XDC community.
+- **[Hedera OpenConvAI Hackathon / Demo Day, May 2025](https://hol.org/hederaai)** — Advisor and judge evaluating applied AI projects for technical depth, user value, and real-world viability; documented by the organizer and [event recap](https://genfinity.io/2025/05/29/xdc-network-may-2025-recap/).
+- **ETHDenver BUIDLathon, March 2, 2024 — XDC sponsor-bounty judge.** Evaluated builder submissions in the sponsor track, distinct from the main-stage finalist jury. [Official sponsor-prize program](https://ethdenver2024.devfolio.co/prizes) · [Personal judging livestream](https://www.youtube.com/watch?v=T0L2H1D1OO4).
+- **[CoinDesk Consensus Web3athon, 2023](https://www.youtube.com/watch?v=vSsZn-2rkTc)** — Invited panelist for the HackerEarth and XDC Web3athon developer webinar; participated in the broader builder program.
+- **[XDC Community Developer Workshop, December 20, 2022](https://www.xdc.dev/tpada13/developers-workshop-functional-nft-use-cases-26h8)** — Named instructor for a developer workshop on functional digital assets, access control, accounting, and application design. The linked source is the program announcement.
 
 ### Accelerators and institutional engagement
 
-- **[Tenity XDC Accelerator](https://genfinity.io/2024/06/13/opportunity-awaits-exploring-tenitys-xdc-accelerator-program/)** — Contributed to the public conversation around startup acceleration and institutional blockchain adoption.
-- **[Plug and Play RWA Accelerator discussion](https://genfinity.io/2025/04/02/xdc-network-march-2025-update/)** — Discussed middleware, product-grade UX, and the infrastructure institutions need to adopt tokenized assets.
-- **[Future of Financial Technology session](https://xdc.org/articles/xdc-weekly-jun-29)** — Joined participants from XDC, Algorand, XRP, and Hedera ecosystems to discuss blockchain-powered finance.
-- **[XDC ecosystem and institutional discussions](https://xdc.org/articles/xdc-weekly-sep-21)** — Participated in cross-ecosystem conversations about finance, adoption, and reducing silos between builders.
+- **[Tenity XDC Accelerator, 2024](https://genfinity.io/2024/06/13/opportunity-awaits-exploring-tenitys-xdc-accelerator-program/)** — Contributed to the public discussion of startup acceleration and institutional adoption.
+- **[Plug and Play RWA Accelerator, 2025](https://genfinity.io/2025/04/02/xdc-network-march-2025-update/)** — Discussed middleware, product-grade UX, and the infrastructure needed for institutional adoption.
+- **[Future of Financial Technology, 2025](https://xdc.org/articles/xdc-weekly-jun-29)** — Joined participants from several technology ecosystems to examine financial infrastructure and interoperability.
+- **[Cross-ecosystem institutional discussion, September 2025](https://xdc.org/articles/xdc-weekly-sep-21)** — Examined asset digitization and reducing silos between builders.
 
 ## Podcasts & Media
 
 Selected professional interviews and appearances at established industry events and media outlets.
 
-- **Ray Fuentes — Conference interviews and live Q&A** — [Consensus 2026](https://www.youtube.com/watch?v=jQ8gHvvP0-o) · [XRP Las Vegas 2025](https://www.youtube.com/watch?v=671fERB-T3c) · [Long-form Q&A](https://www.youtube.com/watch?v=ibt4xDTNu3k). Discussed financial infrastructure, applied AI, tokenization, regulation, and developer adoption.
+- **Ray Fuentes — Conference interviews and live Q&A** — [Consensus 2026](https://www.youtube.com/watch?v=jQ8gHvvP0-o) · [XRP Las Vegas 2025](https://www.youtube.com/watch?v=671fERB-T3c) · [XRP Las Vegas 2024](https://www.youtube.com/watch?v=Qcya8o8zTAU) · [Long-form Q&A](https://www.youtube.com/watch?v=ibt4xDTNu3k). Discussed financial infrastructure, applied AI, tokenization, regulation, and developer adoption.
 - **Genfinity — Recurring interviews and XDC Show appearances** — [Consensus 2024](https://genfinity.io/2024/06/14/recent-updates-celebrating-five-years-of-xdc-networks-impact/) · [Tokenization and institutional adoption](https://open.spotify.com/episode/7Fa7uwFewcr1Y59ARXb6vj) · [London Is Ready](https://music.amazon.com/podcasts/c6b838df-e093-4280-9038-94b88c742a90/episodes/8714d765-b0e2-4e1f-9f09-bceb4b994cba/genfinity-podcast-london-is-ready-xdc-ecosystem-exploration) · [Plug and Play accelerator](https://genfinity.io/2025/04/02/xdc-network-march-2025-update/) · [2026 cross-chain builder spotlight](https://genfinity.io/2026/09/10/cross-chain-builder-spotlight-xdc-algorand-hedera-builders-interview/). Covers enterprise adoption, product-grade infrastructure, institutional accountability, and developer ecosystems.
+- **XDC Foundation — Technical interview programs** — [Community Voices, 2021](https://www.youtube.com/watch?v=jVkm4N2c2N4): interviewed Professor Pramod Viswanath on distributed systems research. [The Stream, Episode 14](https://xdc.org/articles/xdc-the-stream-episode-14) and [Episode 15](https://xdc.org/articles/xdc-the-stream-episode-15), 2024: participated in interviews with technical founders and a solution architect on financial standards, data feeds, and the convergence of AI and distributed systems.
 
 ## Selected Engineering Portfolio
 
