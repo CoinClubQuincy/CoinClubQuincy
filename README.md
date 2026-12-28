@@ -1,7 +1,7 @@
 # R. Quincy Jones
 
-**Founder · Software Architect · Developer Relations · Published Author · Public Speaker**  
-Phoenix, Arizona · Building software systems, developer ecosystems, and public-facing technical institutions since 2018
+**GovTech Founder · Government Intelligence · Software Architect · Applied AI · Developer Relations**  
+Phoenix, Arizona · Building technology for government accessibility and public-service delivery, with engineering experience since 2018
 
 [LinkedIn](https://www.linkedin.com/in/quincy-jones-456b97160/) · [GitHub](https://github.com/CoinClubQuincy) · [Medium](https://medium.com/@quincyj) · [YouTube](https://www.youtube.com/@YourBroQuincy) · [X](https://x.com/YourBroQuincy) · [Developer Forum](https://www.xdc.dev/yourbroquincy) · [Qwoted](https://app.qwoted.com/sources/quincy-jones)
 
@@ -12,7 +12,7 @@ Phoenix, Arizona · Building software systems, developer ecosystems, and public-
 ### [U.S. Digital Response (USDR)](https://www.usdigitalresponse.org/) — Volunteer Network Member
 
 **November 2026–Present · Civic Technology & Public Service**  
-Joined USDR’s volunteer network to contribute software engineering, cloud infrastructure, and applied AI expertise to public-sector projects. Currently awaiting first project placement.
+Member of USDR’s civic technology volunteer network, focused on public-sector digital services, cloud infrastructure, and applied AI.
 
 ## Professional Experience
 
