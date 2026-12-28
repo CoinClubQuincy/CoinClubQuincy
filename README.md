@@ -114,7 +114,7 @@ Public products, systems, specifications, and demonstrations. Each entry is inte
 </td>
 <td valign="top" width="50%">
 
-<h3><a href="https://github.com/CoinClubQuincy/Interface-Model-Language">CIML / IML</a></h3>
+<h3><a href="https://github.com/CoinClubQuincy/Interface-Model-Language">Interface Model Language</a></h3>
 <p>Declarative interface research connecting ABI/OpenAPI inputs, shared models, validation, rendering, and reviewed runtime actions.</p>
 <p><a href="https://github.com/CoinClubQuincy/Interface-Model-Language/blob/main/spec/model.md">Specification</a> · <a href="https://github.com/CoinClubQuincy/Interface-Model-Language#see-it-work">Playground</a></p>
 
