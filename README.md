@@ -124,7 +124,8 @@ Public products, systems, specifications, and demonstrations. Each entry is inte
 <p><strong>The information is public. The path is hidden.</strong> Bureauify is a government intelligence platform designed to take residents, businesses, nonprofits, and public agencies from a plain-language question to completion. It connects source-backed search, qualification, guides, and intelligence-driven workflows across grants, contracts, legislation, and civic services; its vision extends that path into the tools people already use through MCP and automation.</p>
 <p><a href="https://bureauify.com/data">Data</a> · <a href="https://docs.bureauify.com">Docs</a> · <a href="https://bureauify.com/changelog">Changelog</a></p>
 
-<h3><a href="https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server">ARC</a></h3>
+<h3><a href="https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server">Augmented Runtime Command & Control-Server
+</a></h3>
 <p>Open-source control plane for durable context, scoped authority, worker coordination, approvals, and verification receipts.</p>
 <p><a href="https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server#system-architecture">Architecture</a> · <a href="https://github.com/CoinClubQuincy/Augmented-Runtime-Command-Control-Server#five-minute-demonstration">Demo</a></p>
 
